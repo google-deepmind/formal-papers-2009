@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Moa Apagodu, "Series Evaluation of a
-   Quartic Integral", arXiv:0907.4056 (v1), https://arxiv.org/abs/0907.4056v1. Public domain
+   Quartic Integral", arXiv:0907.4056 (v3), https://arxiv.org/abs/0907.4056v3. Public domain
    dedication under CC Public Domain (https://creativecommons.org/licenses/publicdomain/),
    provided without warranties. Modifications: formalized in Lean 4; no endorsement by the
    original authors is implied. See README.md.
@@ -48,7 +48,7 @@ $$\int_{0}^{\infty} \frac{\mathrm{d}x}{(x^{2n} + n a x^n + 1)^{m+1}}.$$
 
 ## Source correspondence
 
-Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v1`
+Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v3`
 (`main.tex`):
 - Proof of Theorem 2 (lines 96–120):
   - Certificate `R(x, a)` (line 99): `Papers.arxiv_0907_4056.quarticAZCert`.
@@ -69,7 +69,7 @@ Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:09
 
 ## Formalization notes
 
-Three typographical discrepancies in the intermediate proof displays of `arXiv:0907.4056v1`
+Three typographical discrepancies in the intermediate proof displays of `arXiv:0907.4056v3`
 (`main.tex`) are recorded here alongside their repaired statements and concrete counterexamples on
 the domain of convergence:
 1. On line 117, the shifted term in the two-step recurrence for `a_l(m)` is printed as

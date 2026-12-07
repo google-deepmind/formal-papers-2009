@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "arxiv-0908.3805"
-  description: "Lean 4 formalization of \"A noncommutative version of the Fejér-Riesz theorem\" (arXiv:0908.3805v1)."
+  description: "Lean 4 formalization of \"A noncommutative version of the Fejér-Riesz theorem\" (arXiv:0908.3805v2)."
   authors:
     - "Google DeepMind"
   license: "Apache-2.0"
@@ -23,7 +23,7 @@ sources:
     url: "https://arxiv.org/abs/0908.3805"
     source_category: "arxiv"
     arxiv: "0908.3805"
-    arxiv_version: "v1"
+    arxiv_version: "v2"
     submitted_date: "2009-08-26"
     updated_date: "2010-07-06"
     venue: "Proc. Amer. Math. Soc. 138 (2010), no. 4, 1243--1248"

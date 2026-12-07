@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Daan van Berkel, "On a curious property of
-   3435", arXiv:0911.3038 (v1), https://arxiv.org/abs/0911.3038. Original paper copyright (c)
+   3435", arXiv:0911.3038 (v2), https://arxiv.org/abs/0911.3038. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -19,7 +19,7 @@ import Mathlib.Data.Nat.Digits.Lemmas
 
 This module formalizes the exhaustive search section (`content/search.tex`) and Figure 1
 (`figure:munchausen`) together with the GAP utility functions `next` and `munchausen` from
-`code/OEIS.g` in Daan van Berkel's *On a curious property of 3435* (`arXiv:0911.3038v1`).
+`code/OEIS.g` in Daan van Berkel's *On a curious property of 3435* (`arXiv:0911.3038v2`).
 
 ## Main declarations
 

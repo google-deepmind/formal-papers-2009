@@ -1,5 +1,7 @@
 # Formalization of *Two Fixed-Point Theorems For Special Mappings* (`arXiv:0903.1504`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 ## Formalization Notes
 
 The notes below record the mathematical discrepancies identified during formalization of A. Beiranvand,
@@ -93,7 +95,7 @@ theorems) are made explicit silently in the Lean signatures and are not listed b
 - **Authors**: A. Beiranvand, S. Moradi, M. Omid, and H. Pazandeh
 - **Copyright**: Copyright © 2009 A. Beiranvand, S. Moradi, M. Omid, and H. Pazandeh (retained under
   the Creative Commons license below)
-- **Source**: [https://arxiv.org/abs/0903.1504](https://arxiv.org/abs/0903.1504) (`arXiv:0903.1504`,
+- **Source**: [https://arxiv.org/abs/0903.1504](https://arxiv.org/abs/0903.1504) (`arXiv:0903.1504v1`,
   `math.FA`, submitted `2009-03-09`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) —
   [https://creativecommons.org/licenses/by/3.0/](https://creativecommons.org/licenses/by/3.0/)

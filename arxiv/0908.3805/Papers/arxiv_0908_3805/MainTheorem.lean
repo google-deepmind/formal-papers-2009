@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yurii Savchuk and Konrad Schmüdgen,
-   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v1),
+   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v2),
    https://arxiv.org/abs/0908.3805 (published in Proc. Amer. Math. Soc. 138 (2010), no. 4,
    1243–1248). Original paper copyright (c) 2009 the authors, licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5–6
@@ -22,7 +22,7 @@ import PaperLib.Analysis.InnerProductSpace.BlockPositivity
 /-!
 # The Noncommutative Fejér–Riesz Theorem and its Operator-Valued Generalization
 
-This module proves the main results of Savchuk and Schmüdgen (`arXiv:0908.3805v1`):
+This module proves the main results of Savchuk and Schmüdgen (`arXiv:0908.3805v2`):
 
 1. **Main Noncommutative Fejér–Riesz Theorem (Theorem 1, Sections 1–2)**: for any element $x$ of
    the universal unital isometry $*$-algebra
@@ -68,15 +68,15 @@ This module proves the main results of Savchuk and Schmüdgen (`arXiv:0908.3805v
 
 ## Source correspondence
 
-- `arXiv:0908.3805v1`, Section 1 (Theorem 1) & Section 2 (Proof of `(iii) → (i)`):
+- `arXiv:0908.3805v2`, Section 1 (Theorem 1) & Section 2 (Proof of `(iii) → (i)`):
   `Papers.«arxiv-0908.3805».exists_isLowerTriangularSeqOp_star_mul_self_of_nonneg`,
   `Papers.«arxiv-0908.3805».noncomm_fejerRiesz_tfae`,
   `Papers.«arxiv-0908.3805».noncomm_fejerRiesz_full_tfae`,
   `Papers.«arxiv-0908.3805».noncomm_fejerRiesz_selfAdjoint_tfae`.
-- `arXiv:0908.3805v1`, Section 3, Remark 2:
+- `arXiv:0908.3805v2`, Section 3, Remark 2:
   `exists_isLowerTriangularSeqOp_star_mul_self_of_mem_toeplitzShiftStarAlg`,
   `Papers.«arxiv-0908.3805».mem_toeplitzShiftStarAlg_nonneg_tfae`.
-- `arXiv:0908.3805v1`, Section 3, Remark 3:
+- `arXiv:0908.3805v2`, Section 3, Remark 3:
   `Papers.«arxiv-0908.3805».exists_isLowerBlockTriangularSeqOp_star_mul_self_of_nonneg`,
   `Papers.«arxiv-0908.3805».operator_noncomm_fejerRiesz_iff`,
   `Papers.«arxiv-0908.3805».exists_infiniteDim_operator_fejerRiesz_witness`.
@@ -314,7 +314,7 @@ private lemma unilateralShiftRep_nonneg_of_uLift {x : IsometryStarAlgebra}
     ext ξ n; rfl
   rwa [hid] at hconj
 
-/-- **Theorem 1 — Main Noncommutative Fejér–Riesz Theorem** (`arXiv:0908.3805v1`, Section 1,
+/-- **Theorem 1 — Main Noncommutative Fejér–Riesz Theorem** (`arXiv:0908.3805v2`, Section 1,
 lines 102–106): for any element $x \in \mathcal{A}$, the following statements are equivalent:
 1. $x = y^* y$ for some $y \in \mathcal{A}$;
 2. $0 \le \pi(x)$ for every unital $*$-representation $\pi$ of $\mathcal{A}$ on a complex Hilbert
@@ -336,7 +336,7 @@ theorem noncomm_fejerRiesz_tfae (x : IsometryStarAlgebra) :
     ⟨y, hy⟩
   tfae_finish
 
-/-- **Full Noncommutative Fejér–Riesz Theorem with Lower-Triangular Witness** (`arXiv:0908.3805v1`,
+/-- **Full Noncommutative Fejér–Riesz Theorem with Lower-Triangular Witness** (`arXiv:0908.3805v2`,
 Theorem 1, lines 102–108): equivalence of (1) $x = y^* y$ with $\pi_0(y)$ lower-triangular,
 (2) $x = y^* y$, (3) $0 \le \pi(x)$ in all Hilbert-space $*$-representations in universe `u`, and
 (4) $0 \le \pi_0(x)$ on $\ell^2(\mathbb{N}_0)$. -/
@@ -414,7 +414,7 @@ section OperatorVersion
 variable {H : Type u} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 
 /-- **Section 3, Remark 3 — Operator-Valued Noncommutative Fejér–Riesz Theorem**
-(`arXiv:0908.3805v1`, lines 296–303): for any complete complex Hilbert space $\mathcal{H}$ and any
+(`arXiv:0908.3805v2`, lines 296–303): for any complete complex Hilbert space $\mathcal{H}$ and any
 operator $X \in \mathcal{X}_{\mathcal{H}}$ satisfying $0 \le X$ on $\ell^2(\mathbb{N}_0,
 \mathcal{H})$, there exists $Y \in \mathcal{X}_{\mathcal{H}}$ such that $X = Y^* Y$ and $Y$ is
 block lower-triangular. -/

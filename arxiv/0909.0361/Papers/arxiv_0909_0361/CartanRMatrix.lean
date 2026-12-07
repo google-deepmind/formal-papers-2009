@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Michael Gekhtman, Michael Shapiro,
    Alexander Stolin, Alek Vainshtein, "Poisson structures compatible with the cluster algebra
-   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v1),
+   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v2),
    https://arxiv.org/abs/0909.0361, DOI: https://doi.org/10.1007/s11005-012-0547-8. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5-6 of
@@ -21,7 +21,7 @@ Formalization of trace-skew operators $S$ on the diagonal Cartan subalgebra of $
 their parametrization by zero-row-sum skew-symmetric $n \times n$ matrices and $(n - 1) \times
 (n - 1)$ skew-symmetric submatrices, the classical $R$-matrices $R_S = R_0 + S\pi_0$ and
 $c R_0 + S\pi_0$, and their extension to full $n \times n$ matrices from Section 3 of Gekhtman,
-Shapiro, Stolin, and Vainshtein (`arXiv:0909.0361v1`), proved under standard Lean axioms.
+Shapiro, Stolin, and Vainshtein (`arXiv:0909.0361v2`), proved under standard Lean axioms.
 
 ## Main declarations
 

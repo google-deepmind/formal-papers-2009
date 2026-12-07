@@ -1,5 +1,7 @@
 # Random Walks on Networks: Cumulative Distribution of Cover Time
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of **Nikola Zlatanov** and **Ljupco Kocarev**, *Random walks on networks:
 cumulative distribution of cover time*, `arXiv:0910.3545v1` (Phys. Rev. E 80, 041102 (2009),
 DOI `10.1103/PhysRevE.80.041102`), verified under **standard Lean axioms** (`propext`,

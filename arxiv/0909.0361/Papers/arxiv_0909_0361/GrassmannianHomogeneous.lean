@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Michael Gekhtman, Michael Shapiro,
    Alexander Stolin, Alek Vainshtein, "Poisson structures compatible with the cluster algebra
-   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v1),
+   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v2),
    https://arxiv.org/abs/0909.0361, DOI: https://doi.org/10.1007/s11005-012-0547-8. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5-6 of

@@ -1,13 +1,15 @@
-# Formalization of `arXiv:0906.1406v1` — *The Drazin Inverse of Linear Combinations of Two Idempotents in Banach Algebras*
+# Formalization of `arXiv:0906.1406v3` — *The Drazin Inverse of Linear Combinations of Two Idempotents in Banach Algebras*
+
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 ## Formalization Notes
 
 The notes below record a typographical block-entry discrepancy encountered when formalizing Shifang
 Zhang and Junde Wu, *The Drazin inverse of the linear combinations of two idempotents in the Banach
-algebra* (`arXiv:0906.1406v1`, `main.tex`). All main theorems,
+algebra* (`arXiv:0906.1406v3`, `main.tex`). All main theorems,
 corollaries, and remarks of the paper hold without modification.
 
-### 1. Example 2.7 (`main.tex`, lines 373–395, `arXiv:0906.1406v1`)
+### 1. Example 2.7 (`main.tex`, lines 373–395, `arXiv:0906.1406v3`)
 
 - **Compiled source statement**: For bounded operators $S, T \in B(\ell_2)$ satisfying $T S \ne 0$,
   Example 2.7 defines
@@ -54,7 +56,7 @@ corollaries, and remarks of the paper hold without modification.
 - **Title**: *The Drazin inverse of the linear combinations of two idempotents in the Banach algebra* (arXiv metadata title: *The Drazin inverse of the linear combinations of two idempotents in the Banach algebras*)
 - **Author(s)**: Shifang Zhang and Junde Wu
 - **Copyright**: Copyright © 2009 Shifang Zhang and Junde Wu (retained under CC BY 3.0)
-- **Source**: https://arxiv.org/abs/0906.1406 (`arXiv:0906.1406v1`, submitted 2009-06-07; published in *Linear Algebra and its Applications*, 436 (2012), 3132–3138; local TeX source in `main.tex`)
+- **Source**: https://arxiv.org/abs/0906.1406 (`arXiv:0906.1406v3`, submitted 2009-06-07; published in *Linear Algebra and its Applications*, 436 (2012), 3132–3138; local TeX source in `main.tex`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (`CC BY 3.0`: https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is provided under CC BY 3.0 without warranties of any kind (see Sections 5–6 of https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_0906_1406.lean` and `Papers/arxiv_0906_1406/*.lean`) and accompanying `README.md` are an AI-generated formalization adapted from the source preprint; mathematical statements and proofs have been translated into Lean 4, and no endorsement by or affiliation with the original authors or copyright holders is implied.
@@ -62,7 +64,7 @@ corollaries, and remarks of the paper hold without modification.
 ## Scope
 
 - **Root umbrella & namespace**: `Papers/arxiv_0906_1406.lean` (all paper declarations live in `namespace Papers.arxiv_0906_1406`).
-- **Coverage**: All theorems, corollaries, remarks, and operator-algebra examples in `arXiv:0906.1406v1` (Sections 1 and 2 of `main.tex`) are formalized with `0` `sorry`s.
+- **Coverage**: All theorems, corollaries, remarks, and operator-algebra examples in `arXiv:0906.1406v3` (Sections 1 and 2 of `main.tex`) are formalized with `0` `sorry`s.
 - **Foundations**: Reuses `IsDrazinInverseOf`, `IsDrazinInvertible`, `IsGroupInvertible`, `drazinInverse`, and `drazinIndex` from `PaperLib.RingTheory.GeneralizedInverse.Drazin`, together with `Mathlib`'s complex Hilbert-space and $C^*$-algebra operator libraries (`lp (fun _ : ℕ ↦ ℂ) 2`, `WithLp 2`, `EuclideanSpace ℂ (Fin 5)`, and `ContinuousLinearMap`).
 
 ## Mathematical Overview
@@ -83,7 +85,7 @@ corollaries, and remarks of the paper hold without modification.
 
 All paper declarations below live in `namespace Papers.arxiv_0906_1406`.
 
-| Paper Item (`main.tex`, `arXiv:0906.1406v1`) | Lean Module | Key Declarations (in `Papers.arxiv_0906_1406`) |
+| Paper Item (`main.tex`, `arXiv:0906.1406v3`) | Lean Module | Key Declarations (in `Papers.arxiv_0906_1406`) |
 |:--- |:--- |:--- |
 | Sec. 1, Similarity & scalar laws (lines 48–69, 177) | `Preliminaries.lean` | `IsIdempotentElem.units_inv_mul_mul`, `drazinInverse_smul`, `drazinIndex_smul`, `drazinInverse_units_inv_mul_mul`, `drazinIndex_units_inv_mul_mul` |
 | Sec. 2, Eq. (3) & unit-index criterion (lines 108–113, 179–181) | `Preliminaries.lean` | `isDrazinInverseOf_iff_sq_mul_and_pow_succ_mul`, `IsDrazinInvertible.drazinIndex_eq_zero_iff_drazinInverse_mul_self` |

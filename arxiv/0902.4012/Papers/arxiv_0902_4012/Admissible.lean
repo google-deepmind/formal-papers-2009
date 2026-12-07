@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work): Adapted (AI-generated Lean 4 formalization) from:
-Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v2),
-https://arxiv.org/abs/0902.4012v2. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
+Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v5),
+https://arxiv.org/abs/0902.4012v5. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
 under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
 Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
 statements and proofs translated and formalized in Lean 4; no endorsement by the original author is
@@ -20,7 +20,7 @@ import Mathlib.Data.Set.Card
 
 This module formalizes the existence of two-sided invariant systems on connected Frobenius diagram
 shapes in admissible categories from Section 2 of Alexandru Chirvasitu, *When is the diagonal
-functor Frobenius?* (`arXiv:0902.4012v2`).
+functor Frobenius?* (`arXiv:0902.4012v5`).
 
 We first prove that when `(U : C ⥤ Type v)` and `(T : Type v ⥤ C)` satisfy the finite-support
 minimality axiom of an admissible category, any smallest finite supporting subset `Y ⊆ X` of an

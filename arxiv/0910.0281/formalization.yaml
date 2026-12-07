@@ -25,8 +25,9 @@ sources:
     url: "https://arxiv.org/abs/0910.0281"
     source_category: "arxiv"
     arxiv: "0910.0281"
+    arxiv_version: "v2"
     submitted_date: "2009-10-01"
-    updated_date: "2009-10-01"
+    updated_date: "2010-03-07"
     venue: "arXiv:0910.0281"
     language: "en"
 

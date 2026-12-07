@@ -23,9 +23,9 @@ sources:
     url: "https://arxiv.org/abs/0906.1406"
     source_category: "arxiv"
     arxiv: "0906.1406"
-    arxiv_version: "v1"
+    arxiv_version: "v3"
     submitted_date: "2009-06-07"
-    updated_date: "2009-06-07"
+    updated_date: "2009-09-12"
     venue: "Linear Algebra and its Applications, 436(2012), 3132-3138"
 
 classification:

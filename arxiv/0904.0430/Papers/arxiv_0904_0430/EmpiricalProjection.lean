@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -17,7 +17,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 /-!
 # Convex Projection Orthogonal Residual Bound, Test Families, and Counterexamples
 
-This module formalizes Section 2.2 Theorem 2 of `arXiv:0904.0430v1` (the uniform high-probability
+This module formalizes Section 2.2 Theorem 2 of `arXiv:0904.0430v2` (the uniform high-probability
 orthogonal residual bound over `feasibleCoeffSet`), uniform smoothness envelopes for the `tanh` and
 asymmetric Gaussian-damped test families, a concrete Model (A) instantiation, and counterexamples
 documenting the necessity of uniform envelope and positivity hypotheses under standard Lean axioms.
@@ -45,7 +45,7 @@ documenting the necessity of uniform envelope and positivity hypotheses under st
 
 ## Formalization notes
 
-* In Appendix B.1, Lemma 1 and Section 2.2, Theorem 2 of `arXiv:0904.0430v1`, second-moment
+* In Appendix B.1, Lemma 1 and Section 2.2, Theorem 2 of `arXiv:0904.0430v2`, second-moment
   `Var`/`Cov` bounds alone do not guarantee finite exponential moments or a uniform sub-Gaussian
   scale without a uniform boundedness / sub-exponential envelope, and the range `λ ≤ λ*_1 √N` in
   Lemma 1 and `δ_N` requires positivity `0 < λ ≤ λ*_1 √N`. Counterexamples are formalized in

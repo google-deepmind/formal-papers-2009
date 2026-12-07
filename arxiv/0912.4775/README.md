@@ -1,5 +1,7 @@
 # First Eigenvalue of the $p$-Laplace Operator Along the Ricci Flow (`arXiv:0912.4775v2`)
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of the mathematical results of **Jia-Yong Wu, Er-Min Wang, and Yu Zheng**, *First eigenvalue of the $p$-Laplace operator along the Ricci flow*, `arXiv:0912.4775v2`.
 
 ## Formalization Notes

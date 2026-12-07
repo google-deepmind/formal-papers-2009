@@ -1,5 +1,7 @@
 # Decidability of the Interval Temporal Logic `ABBar` over the Natural Numbers
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 A complete Lean 4 formalization of *Decidability of the interval temporal logic ABBar over the natural numbers* by A. Montanari, G. Puppis, P. Sala, and G. Sciavicco (`arXiv:0912.3429`, STACS 2010, pp. 597–608). Every definition, lemma, proposition, and theorem of the compiled paper is formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Source & Attribution
@@ -7,7 +9,7 @@ A complete Lean 4 formalization of *Decidability of the interval temporal logic 
 - **Title**: *Decidability of the interval temporal logic ABBar over the natural numbers*
 - **Author(s)**: A. Montanari, G. Puppis, P. Sala, G. Sciavicco
 - **Copyright**: Copyright © 2009 A. Montanari, G. Puppis, P. Sala, G. Sciavicco (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0912.3429 (`arXiv:0912.3429`)
+- **Source**: https://arxiv.org/abs/0912.3429 (`arXiv:0912.3429v2`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.

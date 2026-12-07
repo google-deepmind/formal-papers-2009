@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Moa Apagodu, "Series Evaluation of a
-   Quartic Integral", arXiv:0907.4056 (v1), https://arxiv.org/abs/0907.4056v1. Public domain
+   Quartic Integral", arXiv:0907.4056 (v3), https://arxiv.org/abs/0907.4056v3. Public domain
    dedication under CC Public Domain (https://creativecommons.org/licenses/publicdomain/),
    provided without warranties. Modifications: formalized in Lean 4; no endorsement by the
    original authors is implied. See README.md.
@@ -46,7 +46,7 @@ together with divergence theorems outside the open convergence disk proving that
 
 ## Source correspondence
 
-Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v1`
+Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v3`
 (`main.tex`):
 - Theorem 2 (lines 81–86): `hasSum_quartic_integral`, `hasSum_quarticMaclaurinCoeff`,
   `quartic_integral_eq_tsum`, `not_summable_quarticMaclaurinCoeff_of_one_lt`.

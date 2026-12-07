@@ -3,7 +3,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Shifang Zhang and Junde Wu,
    "The Drazin inverse of the linear combinations of two idempotents in the Banach algebra",
-   arXiv:0906.1406 (v1), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
+   arXiv:0906.1406 (v3), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
    author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided
    without warranties (see Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -14,11 +14,11 @@ public import Papers.arxiv_0906_1406.LinearCombinations
 public import Papers.arxiv_0906_1406.OperatorModels
 
 /-!
-# Group-Inverse Criteria, Revised Theorems, and Concrete Operator Models (`arXiv:0906.1406v1`)
+# Group-Inverse Criteria, Revised Theorems, and Concrete Operator Models (`arXiv:0906.1406v3`)
 
 This module formalizes the group-invertibility criteria, revised sum and difference theorems,
 characteristic-$2$ sharpness witness, and concrete operator-algebra conclusions from Section 2
-(after Remark 2.6) of `arXiv:0906.1406v1` (Shifang Zhang and Junde Wu, *The Drazin inverse of
+(after Remark 2.6) of `arXiv:0906.1406v3` (Shifang Zhang and Junde Wu, *The Drazin inverse of
 the linear combinations of two idempotents in the Banach algebra*):
 
 1. **Revised sum/difference theorem under $P Q P = P$ (Theorem 3.2$'$)**:
@@ -94,7 +94,7 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0906.1406v1`):
+* `main.tex` (`arXiv:0906.1406v3`):
   - Example 2.7, lines 387–395:
     `ContinuousLinearMap.isDrazinInvertible_fstBlockProj_add_nilpotentCornerBlock`,
     `ContinuousLinearMap.drazinInverse_fstBlockProj_add_nilpotentCornerBlock`,
@@ -157,7 +157,7 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Formalization notes
 
-* **Example 2.7 (`arXiv:0906.1406v1`, `main.tex` lines 382–387)**: On line 382, the block operator
+* **Example 2.7 (`arXiv:0906.1406v3`, `main.tex` lines 382–387)**: On line 382, the block operator
   on $H_2 \oplus H_2$ is written as $Q = \begin{pmatrix} I & A \\ B & 0 \end{pmatrix}$ with zero
   $(2, 2)$ entry, where $A = \begin{pmatrix} S & 0 \\ 0 & 0 \end{pmatrix}$,
   $B = \begin{pmatrix} 0 & 0 \\ T & 0 \end{pmatrix}$, and $TS \ne 0$, and line 387 states

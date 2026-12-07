@@ -23,7 +23,7 @@ sources:
     url: "https://arxiv.org/abs/0904.3954"
     source_category: "arxiv"
     arxiv: "0904.3954"
-    arxiv_version: "v1"
+    arxiv_version: "v2"
     submitted_date: "2009-04-24"
     updated_date: "2009-06-05"
     doi: "10.1063/1.3204082"

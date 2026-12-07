@@ -1,5 +1,7 @@
 # Formalization of *The Remote Point Problem, Small Bias Spaces, and Expanding Generator Sets*
 
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of all 18 compiled theorems, lemmas, and corollaries of Vikraman Arvind and Srikanth Srinivasan, *"The Remote Point Problem, Small Bias Spaces, and Expanding Generator Sets"* (`arXiv:0909.5313`). Every result—including the external complexity-theoretic and algebraic prerequisites invoked by the paper (Schreier–Sims permutation group algorithms, McKenzie–Cook parallel membership for bounded-orbit Abelian permutation groups via Berkowitz's algorithm and Mulmuley's rank reduction, logspace-uniform `NC^2`/`FNC^2` circuit simulations of `NL`/`L`/`FL`, and the Alon–Mansour–Naor small-bias construction)—is proved unconditionally under the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero custom or megatheorem axioms.
 
 ## Source & Attribution
@@ -7,7 +9,7 @@ Lean 4 (`v4.36.0`) formalization of all 18 compiled theorems, lemmas, and coroll
 - **Title**: *The Remote Point Problem, Small Bias Spaces, and Expanding Generator Sets*
 - **Author(s)**: Vikraman Arvind, Srikanth Srinivasan
 - **Copyright**: Copyright © 2009 Vikraman Arvind, Srikanth Srinivasan (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0909.5313 (`arXiv:0909.5313`)
+- **Source**: https://arxiv.org/abs/0909.5313 (`arXiv:0909.5313v3`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.

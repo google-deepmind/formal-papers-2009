@@ -1,7 +1,9 @@
-# Series Evaluation of a Quartic Integral (`arXiv:0907.4056v1`)
+# Series Evaluation of a Quartic Integral (`arXiv:0907.4056v3`)
+
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 Lean 4 (`v4.36.0`) formalization of Moa Apagodu, *Series Evaluation of a Quartic Integral*
-(`arXiv:0907.4056v1`). Every formalized theorem, definition, creative-telescoping identity,
+(`arXiv:0907.4056v3`). Every formalized theorem, definition, creative-telescoping identity,
 differential equation, recurrence, and counterexample is proved under standard Lean axioms
 (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s, zero `megatheorem`s, and zero
 open-conjecture hypotheses.
@@ -10,7 +12,7 @@ open-conjecture hypotheses.
 
 - **Title**: *Series Evaluation of a Quartic Integral*
 - **Author(s)**: Moa Apagodu (Department of Mathematics, Virginia Commonwealth University)
-- **Source**: https://arxiv.org/abs/0907.4056 (formalized version: `arXiv:0907.4056v1`, 2009-07-23)
+- **Source**: https://arxiv.org/abs/0907.4056 (formalized version: `arXiv:0907.4056v3`, 2009-07-23)
 - **Copyright / Public-Domain Dedication**: Dedicated to the public domain by the author under the
   Creative Commons Public Domain Dedication and Certification; original authorship credited to
   Moa Apagodu (2009).
@@ -22,7 +24,7 @@ open-conjecture hypotheses.
   without warranties of any kind (see https://creativecommons.org/licenses/publicdomain/).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_0907_4056/`, the
   umbrella module `Papers/arxiv_0907_4056.lean`, and this `README.md` are an AI-generated
-  mathematical formalization adapted from `arXiv:0907.4056v1`. No endorsement by or affiliation
+  mathematical formalization adapted from `arXiv:0907.4056v3`. No endorsement by or affiliation
   with the original author is implied.
 
 ## Scope and Module Mapping
@@ -31,7 +33,7 @@ All declarations reside in `namespace Papers.arxiv_0907_4056` and are exported t
 umbrella module [`Papers/arxiv_0907_4056.lean`](Papers/arxiv_0907_4056/)
 (`'Papers.arxiv_0907_4056'`).
 
-- **Formalized results**: All four theorems of `arXiv:0907.4056v1` (Theorem 1 hypergeometric
+- **Formalized results**: All four theorems of `arXiv:0907.4056v3` (Theorem 1 hypergeometric
   evaluation, Theorem 2 single-sum Maclaurin evaluation of Moll's quartic integral, Theorem 3
   one-parameter trinomial generalization, and Theorem 4 two-parameter trinomial generalization),
   sharp necessary and sufficient Lebesgue integrability conditions on `(0, ∞)`, sharp convergence
@@ -48,7 +50,7 @@ umbrella module [`Papers/arxiv_0907_4056.lean`](Papers/arxiv_0907_4056/)
   general theorem claim beyond the $n = 2$ specialization on line 208, which is formalized in
   [`MollPolynomial.lean`](Papers/arxiv_0907_4056/MollPolynomial.lean).
 
-| Module | Compiled `.tex` correspondence (`arXiv:0907.4056v1`) | Principal Lean declarations (`Papers.arxiv_0907_4056.*`) |
+| Module | Compiled `.tex` correspondence (`arXiv:0907.4056v3`) | Principal Lean declarations (`Papers.arxiv_0907_4056.*`) |
 | :--- | :--- | :--- |
 | [`Integrability.lean`](Papers/arxiv_0907_4056/Integrability.lean) | Integrands, Maclaurin coefficients, and existence domains for Theorems 1–4 (`main.tex`, lines 56–60, 81–86, 147–164, 186–195) | `quarticMaclaurinCoeff`, `trinomialMaclaurinCoeff`, `trinomialMaclaurinCoeff_two`, `quarticIntegrand`, `quarticIntegral`, `trinomialIntegrand`, `trinomialZIntegrand`, `trinomialIntegral`, `integrableOn_quartic_iff`, `integrableOn_trinomial_int_iff`, `integrableOn_trinomialZIntegrand_iff`, `integrableOn_paramTrinomial_iff` |
 | [`SeriesEval.lean`](Papers/arxiv_0907_4056/SeriesEval.lean) | Theorems 2, 3, and 4 and sharp convergence disks (`main.tex`, lines 81–86, 147–156, 186–195) | `hasSum_quartic_integral`, `hasSum_quarticMaclaurinCoeff`, `quartic_integral_eq_tsum`, `hasSum_trinomial_integral`, `hasSum_trinomialMaclaurinCoeff`, `trinomial_integral_eq_tsum`, `trinomial_integral_nat_eq_tsum`, `hasSum_paramTrinomial_integral`, `paramTrinomial_integral_eq_tsum`, `paramTrinomial_integral_nat_eq_tsum`, `not_summable_quarticMaclaurinCoeff_of_one_lt`, `not_summable_trinomialMaclaurinCoeff_of_two_lt`, `not_summable_paramTrinomial_of_two_lt` |
@@ -60,12 +62,12 @@ umbrella module [`Papers/arxiv_0907_4056.lean`](Papers/arxiv_0907_4056/)
 ## Formalization Notes
 
 All four main theorems (Theorems 1–4), the `(Polypart)` factorization (`main.tex:129`), and the
-finite convolution formulas for $d_n(m)$ (`main.tex:143–145`) in `arXiv:0907.4056v1` hold on their
+finite convolution formulas for $d_n(m)$ (`main.tex:143–145`) in `arXiv:0907.4056v3` hold on their
 natural domains of convergence. In four intermediate proof displays and the closing $n = 2$ remark
-of `arXiv:0907.4056v1`, small typographical discrepancies appear in the printed formulas; each is
+of `arXiv:0907.4056v3`, small typographical discrepancies appear in the printed formulas; each is
 accompanied by a compiling counterexample and a repaired theorem proved under standard Lean axioms:
 
-1. **Shifted recurrence index in the proof of Theorem 2 (`main.tex:117`, `arXiv:0907.4056v1`)**:
+1. **Shifted recurrence index in the proof of Theorem 2 (`main.tex:117`, `arXiv:0907.4056v3`)**:
    The printed display writes
    `(-4l^2 + (-8m - 8)l - 4m - 3) a_l(m) + (4l^2 + 12l + 8) a_l(m)(l + 2) = 0`, writing the
    index shift `l + 2` as a multiplicative factor rather than `a_{l+2}(m)`.
@@ -76,7 +78,7 @@ accompanied by a compiling counterexample and a repaired theorem proved under st
      ([`CreativeTelescoping.lean`](Papers/arxiv_0907_4056/CreativeTelescoping.lean)) proves the shifted two-step
      recurrence with `a_{l+2}(m)` for all `m, l : ℕ`.
 
-2. **Linear coefficient after `z = x^n` in the proof of Theorem 3 (`main.tex:163`, `arXiv:0907.4056v1`)**:
+2. **Linear coefficient after `z = x^n` in the proof of Theorem 3 (`main.tex:163`, `arXiv:0907.4056v3`)**:
    Substituting `z = x^n` into `(x^{2n} + n a x^n + 1)^{-(m+1)}` gives denominator factor
    `z^2 + n a z + 1`; the printed display carries over `2 a` from `n = 2`.
    - Counterexample: `Papers.arxiv_0907_4056.trinomial_integral_ne_literal_two_z_sub`
@@ -86,7 +88,7 @@ accompanied by a compiling counterexample and a repaired theorem proved under st
      ([`CreativeTelescoping.lean`](Papers/arxiv_0907_4056/CreativeTelescoping.lean)) proves the change-of-variables
      identity with linear coefficient `n * a` for all `0 < n`, `m : ℕ`, and `-2 < n * a`.
 
-3. **Leading `D_a^2` coefficient in the proof of Theorem 3 (`main.tex:169,181`, `arXiv:0907.4056v1`)**:
+3. **Leading `D_a^2` coefficient in the proof of Theorem 3 (`main.tex:169,181`, `arXiv:0907.4056v3`)**:
    For the unscaled `z`-integrand `(n (z^2 + b z + 1)^{m+1} z^{1 - 1/n})^{-1}` with certificate
    `R(z, b)` (`main.tex:175`), the second-order creative-telescoping term is `-n^2 (b^2 - 4) D_b^2`
    (rescaling under `b = n a` to `-(n^2 a^2 - 4) D_a^2`), whereas lines 169 and 181 print
@@ -102,7 +104,7 @@ accompanied by a compiling counterexample and a repaired theorem proved under st
      `Papers.arxiv_0907_4056.trinomialIntegral_ode`
      ([`AnnihilatingODE.lean`](Papers/arxiv_0907_4056/AnnihilatingODE.lean)).
 
-4. **Reciprocal prefactor in the `n = 2` specialization of the closing `Problem` (`main.tex:201–208`, `arXiv:0907.4056v1`)**:
+4. **Reciprocal prefactor in the `n = 2` specialization of the closing `Problem` (`main.tex:201–208`, `arXiv:0907.4056v3`)**:
    After writing `P_m^n(a) := closedForm(n, m, a) * (1/(2n) * ∑ ...)`, line 208 records
    `closedForm(2, m, a) = (π / 2) * (2(a + 1))^{-(m + 1/2)}`, which is the prefactor multiplying
    `P_m(a)` in Theorem 1 rather than its reciprocal `2 (2(a + 1))^{m + 1/2} / π` used in

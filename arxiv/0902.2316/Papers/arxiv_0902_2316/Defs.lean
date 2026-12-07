@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Ivan Yu. Mogilnykh, "On weak isometries of
-   Preparata codes", arXiv:0902.2316 (v1), https://arxiv.org/abs/0902.2316. Original paper
+   Preparata codes", arXiv:0902.2316 (v3), https://arxiv.org/abs/0902.2316. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
    https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -18,7 +18,7 @@ public import PaperLib.InformationTheory.Coding.PrescribedDistance
 # Binary Codes, Minimal Distance Graphs, Weak Isometries, and Metrical Rigidity
 
 Foundational definitions and preliminary equivalences from Section 1 of Ivan Yu. Mogilnykh,
-*On weak isometries of Preparata codes* (`arXiv:0902.2316v1`):
+*On weak isometries of Preparata codes* (`arXiv:0902.2316v3`):
 
 1. **Binary word space $E^n$ and code parameters**: `BinaryWord n` (`Fin n → ZMod 2`),
    `IsCodeWithParams`, `IsReducedCode`, support-intersection and symmetric-difference identities

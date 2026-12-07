@@ -1,6 +1,8 @@
-# Formalization of "Radicals of symmetric cellular algebras" (`arXiv:0911.3524v1`)
+# Formalization of "Radicals of symmetric cellular algebras" (`arXiv:0911.3524v3`)
 
-This directory contains a complete Lean 4 formalization of Yanbo Li's paper *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`), built on canonical carriers from `Mathlib`, `TauCeti`, and `PaperLib` (`LinearMap.IsSymmetricPerfTrace`, `Algebra.WeakCellularBasis`, `TauCeti.CellularBasis`, `Ring.jacobson`, `IsSemisimpleRing`, `TensorProduct`, and `FractionRing`).
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
+This directory contains a complete Lean 4 formalization of Yanbo Li's paper *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v3`), built on canonical carriers from `Mathlib`, `TauCeti`, and `PaperLib` (`LinearMap.IsSymmetricPerfTrace`, `Algebra.WeakCellularBasis`, `TauCeti.CellularBasis`, `Ring.jacobson`, `IsSemisimpleRing`, `TensorProduct`, and `FractionRing`).
 
 All definitions, lemmas, propositions, theorems, corollaries, examples, and counterexamples are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero extra axioms or external megatheorems. Two mathematical discrepancies in the compiled source are repaired and witnessed by explicit counterexamples documented in [Formalization Notes](#formalization-notes).
 
@@ -9,14 +11,14 @@ All definitions, lemmas, propositions, theorems, corollaries, examples, and coun
 - **Title**: *Radicals of symmetric cellular algebras*
 - **Author(s)**: Yanbo Li
 - **Copyright**: Copyright © 2009 Yanbo Li (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0911.3524 (`arXiv:0911.3524v1`); arXiv math.RT (2009)
+- **Source**: https://arxiv.org/abs/0911.3524 (`arXiv:0911.3524v3`); arXiv math.RT (2009)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion README.md are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Mathematical Content
 
-Every compiled declaration and theorem from Sections 2–5 of `main.tex` (`arXiv:0911.3524v1`) is formalized in `namespace Papers.arxiv_0911_3524`:
+Every compiled declaration and theorem from Sections 2–5 of `main.tex` (`arXiv:0911.3524v3`) is formalized in `namespace Papers.arxiv_0911_3524`:
 
 - **Section 2 (Preliminaries)**: non-degenerate associative symmetric bilinear forms and symmetrizing traces (`Definition 2.1`), dual-basis multiplication by structure constants (`Lemma 2.2`), change-of-trace expansion (`Lemma 2.3`), Goodman's weakened cellular algebras (`Definition 2.4` and strict equivalence when `2 ∈ Rˣ` in `Remark 2.5`), sandwich congruence and symmetry of `Φ_λ` (`Lemma 2.6`), cell modules and `W(λ) ⊗_R i(W(λ)) ≃ₗ[R] span_R{C_{S,T}^λ}` (`Definition 2.7`, `Lemma 2.8`), simple quotient classification (`Theorem 2.9`), Graham–Lehrer semisimplicity criterion (`Theorem 2.10`), Gram-matrix determinant invariance, and `dim_K L_λ = rank G(λ)`.
 - **Section 3 (Symmetric cellular algebras & dual cellular bases)**:
@@ -56,9 +58,9 @@ Every compiled declaration and theorem from Sections 2–5 of `main.tex` (`arXiv
 
 ## Formalization Notes
 
-The formalization of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`, `main.tex`), identified two mathematical discrepancies in the compiled source, both of which are witnessed by explicit counterexamples and repaired under standard Lean axioms.
+The formalization of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v3`, `main.tex`), identified two mathematical discrepancies in the compiled source, both of which are witnessed by explicit counterexamples and repaired under standard Lean axioms.
 
-### 1. Lemma 3.2, Step 1 (`main.tex:332-344`, `arXiv:0911.3524v1`) — Dual anti-involution congruence over non-reduced rings
+### 1. Lemma 3.2, Step 1 (`main.tex:332-344`, `arXiv:0911.3524v3`) — Dual anti-involution congruence over non-reduced rings
 
 - **Compiled statement**: Over an arbitrary commutative ring $R$ with identity, if $A$ is a symmetric cellular algebra with Goodman cell datum $(\Lambda, M, C, i)$ and symmetrizing trace $\tau$, then the dual basis $D = \{D_{S, T}^\lambda\}$ is again a cellular basis of $A$ with respect to $\Lambda^{\mathrm{op}}$ and the same anti-involution $i$.
 - **Discrepancy**: In Step 1 of the proof (`main.tex:342-343`), showing that $r_{U, V, \lambda} \neq 0$ implies $V = S$ and $U = T$ establishes only that
@@ -69,7 +71,7 @@ The formalization of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv
   - Step 2 (left and right cellular multiplication congruences for $D$) holds unconditionally over every commutative ring `R` (`mul_dualCellElem_sub_sum_mem`, `dualCellElem_mul_sub_sum_mem`), as do `Lemma 3.1`, `Lemma 3.4`, and `Lemma 3.6`.
   - Full dual cellularity (`Lemma 3.2`) is proved under any of three sharp conditions: `[IsReduced R]` (`dualCellularBasis`, which covers every integral domain and field used in Sections 4–5), `IsUnit (2 : R)` (`dualCellularBasisOfIsUnitTwo`), or `∀ a, τ (i a).unop = τ a` (`dualCellularBasisOfInv`, matching `Remark 3.3` at `main.tex:366-368`). `Lemma 3.8` (`dualCellLayer_tensorEquiv`) inherits `[IsReduced R]` directly from `Lemma 3.2` (`dualCellularBasis`).
 
-### 2. Example $\mathbb{Z}_3 S_3$, displayed product formula (`main.tex:693`, `arXiv:0911.3524v1`)
+### 2. Example $\mathbb{Z}_3 S_3$, displayed product formula (`main.tex:693`, `arXiv:0911.3524v3`)
 
 - **Compiled statement**: In the worked example $A = \mathbb{F}_3 S_3$ (`main.tex:662-702`), the second displayed product (`main.tex:693`) is written
   $$C_{1, 2}^{(2, 1)} D_{2, 1}^{(2, 1)} = 1 + s_1 - s_2 - s_1 s_2 s_1,$$

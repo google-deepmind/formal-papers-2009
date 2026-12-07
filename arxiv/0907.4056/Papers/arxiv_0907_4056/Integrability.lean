@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Moa Apagodu, "Series Evaluation of a
-   Quartic Integral", arXiv:0907.4056 (v1), https://arxiv.org/abs/0907.4056v1. Public domain
+   Quartic Integral", arXiv:0907.4056 (v3), https://arxiv.org/abs/0907.4056v3. Public domain
    dedication under CC Public Domain (https://creativecommons.org/licenses/publicdomain/),
    provided without warranties. Modifications: formalized in Lean 4; no endorsement by the
    original authors is implied. See README.md.
@@ -44,7 +44,7 @@ and proves sharp necessary and sufficient conditions for Lebesgue integrability 
 
 ## Source correspondence
 
-Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v1`
+Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v3`
 (`main.tex`):
 - Quartic integral and Maclaurin coefficients in Theorem 1 and Theorem 2 (lines 56–60, 81–86):
   `quarticIntegrand`, `quarticIntegral`, `quarticMaclaurinCoeff`, `integrableOn_quartic_iff`.

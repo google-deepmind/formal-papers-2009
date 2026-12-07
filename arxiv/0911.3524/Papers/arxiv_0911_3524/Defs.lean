@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -16,7 +16,7 @@ public import PaperLib.Algebra.Cellular.Semisimple
 # Preliminaries on Symmetric Algebras, Dual Bases, and Goodman Cellular Algebras
 
 This module formalizes Section 2 of Yanbo Li, *Radicals of symmetric cellular
-algebras* (`arXiv:0911.3524v1`), together with the transposed dual-basis indexing convention used
+algebras* (`arXiv:0911.3524v3`), together with the transposed dual-basis indexing convention used
 throughout Sections 3–5, all proved under standard Lean axioms on canonical `Mathlib`, `TauCeti`,
 and `PaperLib` carriers (`LinearMap.BilinForm`, `LinearMap.IsSymmetricPerfTrace`, and
 `Algebra.WeakCellularBasis`).
@@ -53,7 +53,7 @@ and `PaperLib` carriers (`LinearMap.BilinForm`, `LinearMap.IsSymmetricPerfTrace`
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 2):
+* `main.tex` (`arXiv:0911.3524v3`, Section 2):
   * Definition 2.1 (`main.tex:124-128`): `IsNondegenerateBilinForm`,
     `IsAssociativeBilinForm`, `IsSymmetricAlgebraForm`, `IsSymmetricAlgebraOnBasis`,
     `symmetrizingTrace`, `isSymmetricAlgebraForm_iff`,

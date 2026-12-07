@@ -1,12 +1,14 @@
 # Non-Bayesian Particle Filters (`arXiv:0905.2181v1`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of the mathematical models, sampling algorithms, posterior/bridge identities, and statistical estimators in Alexandre J. Chorin and Xuemin Tu, *"Non-Bayesian particle filters"* (`arXiv:0905.2181v1`, 2009-05-13 staged source `CT09regular.tex`).
 
 All declarations in `namespace Papers.arxiv_0905_2181` are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero additional axioms.
 
 ## Formalization Notes
 
-The notes below record typographical and algebraic discrepancies observed while formalizing the compiled LaTeX source (`CT09regular.tex`, text before `\end{document}`) of Alexandre J. Chorin and Xuemin Tu, *"Non-Bayesian particle filters"* (`arXiv:0905.2181v1`, 2009-05-13 staged source). Counterexamples for each item on canonical carriers and benchmark parameters are formalized in `Papers/arxiv-0905.2181/Errata.lean` under standard Lean axioms.
+The notes below record typographical and algebraic discrepancies observed while formalizing the compiled LaTeX source (`CT09regular.tex`, text before `\end{document}`) of Alexandre J. Chorin and Xuemin Tu, *"Non-Bayesian particle filters"* (`arXiv:0905.2181v1`, 2009-05-13 staged source). Counterexamples for each item on canonical carriers and benchmark parameters are formalized in `Papers/arxiv_0905_2181/Errata.lean` under standard Lean axioms.
 
 ---
 
@@ -18,7 +20,7 @@ The notes below record typographical and algebraic discrepancies observed while 
 * **Note**: Completing the square on $\frac{(x - a_1)^2}{2 v_1} + \frac{(x - a_2)^2}{2 v_2}$ gives the precision-weighted mean $\frac{a_1 v_2 + a_2 v_1}{v_1 + v_2}$ (the two expressions agree in Section 2 where $V_1 = V_2 = \sigma/2$) and the mismatch phase $\frac{(a_1 - a_2)^2}{2(v_1 + v_2)}$ (matching Section 2 line 162 and Section 4 line 353, whereas Section 5 line 502 omits the factor $1/2$). Line 503 also writes $a_1 = 2 a^1, a_2 = X^{\text{tot}}$ as shorthand for $2 a_x^1$ and $dX^{\text{tot}}$.
 * **Formalization & verified counterexamples**:
   * Amended definitions: `gaussianFusionMean`, `gaussianFusionPhase`, `backwardStageTwoMean`, and `backwardStageTwoPhase`.
-  * Counterexamples in `Papers/arxiv-0905.2181/Errata.lean`: `errata_gaussian_fusion_mean_swapped_weights` (on the ship azimuth benchmark `shipBenchmarkX₀`, `shipBenchmarkY₀`, `shipBenchmarkSigma`, `shipBenchmarkS`, where $v_1 \ne v_2$) and `errata_backward_phase_missing_half` (for arbitrary $v_1, v_2 > 0$ and $a_1 \ne a_2$).
+  * Counterexamples in `Papers/arxiv_0905_2181/Errata.lean`: `errata_gaussian_fusion_mean_swapped_weights` (on the ship azimuth benchmark `shipBenchmarkX₀`, `shipBenchmarkY₀`, `shipBenchmarkSigma`, `shipBenchmarkS`, where $v_1 \ne v_2$) and `errata_backward_phase_missing_half` (for arbitrary $v_1, v_2 > 0$ and $a_1 \ne a_2$).
 
 ---
 
@@ -35,7 +37,7 @@ The notes below record typographical and algebraic discrepancies observed while 
   2. As Section 4 notes at lines 381–382 (*"after the iteration the variables $X_i^{n+1}, Y_i^{n+1}$ are no longer independent"*), inverting the rotation $Q$ maps the diagonal covariance $\mathrm{diag}(\bar{v}, \sigma)$ in $(\eta, \eta_+)$ coordinates to the correlated $2 \times 2$ covariance matrix $Q^\top \mathrm{diag}(\bar{v}, \sigma) Q$ with off-diagonal entry $c_{xy} = f_x f_y (\bar{v} - \sigma)/(f_x^2 + f_y^2)$. Whenever $f_x \ne 0$, $f_y \ne 0$, and $\bar{v} \ne \sigma$, the linearized quadratic form contains a nonzero mixed cross-term $f_x f_y / s$ and cannot factor as a diagonal sum in unrotated $(dX, dY)$ coordinates, whereas independent univariate draws $(\xi_x, \xi_y)$ have zero covariance.
 * **Formalization & verified counterexamples**:
   * Amended definitions & theorems: `constraintRotation`, `etaOrthoCoord`, `forwardStepUpdate`, `forwardCovMatrix`, `forwardStep_hasLaw_multivariateGaussian`, and `shipBenchmark_forwardStep_correlated`.
-  * Counterexamples in `Papers/arxiv-0905.2181/Errata.lean`: `errata_printed_etaOrthoCoord_not_orthogonal`, `errata_forward_no_diagonal_quadratic_form`, `errata_independent_draws_zero_cov`, and `errata_independent_gaussian_draws_zero_cov`.
+  * Counterexamples in `Papers/arxiv_0905_2181/Errata.lean`: `errata_printed_etaOrthoCoord_not_orthogonal`, `errata_forward_no_diagonal_quadratic_form`, `errata_independent_draws_zero_cov`, and `errata_independent_gaussian_draws_zero_cov`.
 
 ---
 
@@ -51,7 +53,7 @@ The notes below record typographical and algebraic discrepancies observed while 
   3. Analogously to Section 4, the full three-factor linearized backward quadratic exponent in lines 453–462 has mixed second difference $f_x f_y / (4 s) \ne 0$ whenever $f_x \ne 0$, $f_y \ne 0$, and $s \ne 0$, and the Stage 1 inverse-rotated Cartesian covariance for $(dX^n, dY^n)$ has nonzero off-diagonal covariance $f_x f_y (v_{1,\eta} - 4\sigma) / (4(f_x^2 + f_y^2))$ on the ship azimuth benchmark. Consequently, the two-stage algorithm in lines 487–505 performs exact rotated fusion in Stage 1 followed by decoupled Cartesian marginal fusion in Stage 2 rather than diagonalizing the joint unrotated quadratic form.
 * **Formalization & verified counterexamples**:
   * Amended definitions & theorems: `backwardStageOne_exponent_eq`, `backwardStageTwo_plane_exponent_eq`, `backwardNewTotalStep`, `backwardMidpointReplacement` / `backwardMidpointReplacement_eq`, `backwardIterStep_hasLaw_marginals`, and `backwardStep_fixedPoint_decoupled_eq`.
-  * Counterexamples in `Papers/arxiv-0905.2181/Errata.lean`: `errata_backward_exponent_y_var_mismatch`, `errata_backward_midpoint_scaling`, `errata_backward_no_diagonal_quadratic_form`, and `errata_backward_stageOne_correlated`.
+  * Counterexamples in `Papers/arxiv_0905_2181/Errata.lean`: `errata_backward_exponent_y_var_mismatch`, `errata_backward_midpoint_scaling`, `errata_backward_no_diagonal_quadratic_form`, and `errata_backward_stageOne_correlated`.
 
 ---
 
@@ -64,7 +66,7 @@ The notes below record typographical and algebraic discrepancies observed while 
 * **Note**: Since the $N$ path increments in Eq. (4) (line 177) use $a_0, a_1, \dots, a_{N-1}$, the first half consists of the $N/2$ indices $0, \dots, N/2 - 1$ ($A_1 = \sum_{n=0}^{N/2-1} a_n$) and the second half consists of $N/2, \dots, N - 1$ ($A_2 = X - \sum_{n=N/2}^{N-1} a_n$); the printed sums omit $a_0$ and include $a_{N/2}$ in $A_1$. In Section 3, "$x^0 = y^0$ given" is a typographical slip for "$x^0, y^0$ given", as $x_0 = 0.01 \ne 20 = y_0$.
 * **Formalization & verified counterexamples**:
   * Amended definitions & theorems: `dyadicLeftHalf`, `dyadicRightHalf`, `chainlessPath`, `shipTrajectory`, `shipBenchmarkX₀`, and `shipBenchmarkY₀`.
-  * Counterexamples in `Papers/arxiv-0905.2181/Errata.lean`: `errata_dyadic_sum_index_mismatch` (on $N = 4$) and `errata_ship_azimuth_initial_condition`.
+  * Counterexamples in `Papers/arxiv_0905_2181/Errata.lean`: `errata_dyadic_sum_index_mismatch` (on $N = 4$) and `errata_ship_azimuth_initial_condition`.
 
 ---
 
@@ -77,8 +79,8 @@ The notes below record typographical and algebraic discrepancies observed while 
   1. Multiplying $K T$ by the uniform step bound $M = \sup_{j \ge 0} \|\mathbf{x}^{j+1} - \mathbf{x}^j\|_\infty$ does not ensure convergence when $K T > 1$: even in the positive implicit-factor regime $1 - \delta f'(z) > 0$ with constant step norm $\|\mathbf{x}^{j+1} - \mathbf{x}^j\|_\infty = M > 0$ across all iterates $j \in \mathbb{N}$ satisfying $K T M < 1$, the iteration can oscillate in a non-convergent period-$2$ cycle around the fixed point.
   2. When $f' \ne 0$ varies with $x$ in the balanced implicit discretization $\sigma_n(x) = \sigma \delta / (1 - \delta f'(x))^2$, the dyadic midpoint update multiplies the standard normal draw $\xi_r$ by $\sqrt{\bar{v}(\mathbf{x})}$, so the Lipschitz modulus of the iteration operator depends linearly on $\|\xi\|_\infty$; no finite global Lipschitz or contraction constant holds uniformly over unbounded $\xi \in \mathbb{R}^{2^k - 1}$.
 * **Formalization & verified counterexamples**:
-  * Amended theorems in `Papers/arxiv-0905.2181/NonlinearPathIteration.lean`: `contractingWith_nonlinearPathIterate` and `existsUnique_fixedPoint_eulerDrift` (contraction under $K < 1$ on $[0, 1]$ for constant variance), together with `chainlessPath_sub_le`, `contractingWith_nonlinearPathIterate_var`, `existsUnique_fixedPoint_balancedImplicit_var`, and `existsUnique_fixedPoint_sinDrift_balancedImplicit` (contraction on bounded innovation draws $|\xi_r| \le R$ for state-dependent balanced implicit variance).
-  * Counterexamples in `Papers/arxiv-0905.2181/Errata.lean`: `errata_ktm_lt_one_counterexample` (linear balanced implicit drift $f(z, t) = \frac{4}{3}z$ with $1 - \delta f'(z) = 1/3 > 0$, uniform step norm $\|T^{[n+1]}(x^{(0)}) - T^{[n]}(x^{(0)})\|_\infty = M = 1/4$ for all $n \in \mathbb{N}$, and $K T M = 1/3 < 1$ whose iterates oscillate period-$2$ without converging) and `errata_variable_variance_no_unbounded_xi_contraction` (nonlinear `sinDrift` with $K T = 1/4 < 1$ admitting no $\xi$-uniform Lipschitz or contraction bound across unbounded $\xi$).
+  * Amended theorems in `Papers/arxiv_0905_2181/NonlinearPathIteration.lean`: `contractingWith_nonlinearPathIterate` and `existsUnique_fixedPoint_eulerDrift` (contraction under $K < 1$ on $[0, 1]$ for constant variance), together with `chainlessPath_sub_le`, `contractingWith_nonlinearPathIterate_var`, `existsUnique_fixedPoint_balancedImplicit_var`, and `existsUnique_fixedPoint_sinDrift_balancedImplicit` (contraction on bounded innovation draws $|\xi_r| \le R$ for state-dependent balanced implicit variance).
+  * Counterexamples in `Papers/arxiv_0905_2181/Errata.lean`: `errata_ktm_lt_one_counterexample` (linear balanced implicit drift $f(z, t) = \frac{4}{3}z$ with $1 - \delta f'(z) = 1/3 > 0$, uniform step norm $\|T^{[n+1]}(x^{(0)}) - T^{[n]}(x^{(0)})\|_\infty = M = 1/4$ for all $n \in \mathbb{N}$, and $K T M = 1/3 < 1$ whose iterates oscillate period-$2$ without converging) and `errata_variable_variance_no_unbounded_xi_contraction` (nonlinear `sinDrift` with $K T = 1/4 < 1$ admitting no $\xi$-uniform Lipschitz or contraction bound across unbounded $\xi$).
 
 ---
 
@@ -100,36 +102,36 @@ The notes below record typographical and algebraic discrepancies observed while 
 
 ## Module Map (`Papers.arxiv_0905_2181`)
 
-1. **`Papers/arxiv-0905.2181/StateSpaceAndGaussianFusion.lean`** (Sections 1, 2, 3, 4, 5):
+1. **`Papers/arxiv_0905_2181/StateSpaceAndGaussianFusion.lean`** (Sections 1, 2, 3, 4, 5):
    - Continuous-time filtered Brownian Itô SDE and discrete-time Gaussian observation model (`StateSpaceDiffusion`, `IsStateSpaceObservationRealization`, `obsDim_le_stateDim`, `obsNoiseCov_eq_diagonal`), observation residual law $\mathcal{N}(0, G G^\top)$ independent of the state, and single-step Boltzmann–Gibbs posterior disintegration `bayes_posterior_disintegration` (`stepPosteriorMeasure`).
    - Explicit filtered product-space probabilistic realization `exists_isStateSpaceObservationRealization_shipAzimuth` for the two-dimensional ship azimuth diffusion `shipAzimuthDiffusion`.
    - Exact one-dimensional conjugate Gaussian fusion calculus (`gaussianFusionVar`, `gaussianFusionMean`, `gaussianFusionPhase`, `gaussian_product_exponent_eq`, `exp_neg_gaussian_product`, `gaussianPDFReal_mul_eq`, `integral_exp_neg_gaussian_product`).
 
-2. **`Papers/arxiv-0905.2181/ChainlessPathSampling.lean`** (Section 2):
+2. **`Papers/arxiv_0905_2181/ChainlessPathSampling.lean`** (Section 2):
    - Balanced implicit discretization of scalar diffusions (`balancedImplicitStep`, `balancedImplicitDrift`, `balancedImplicitVar`, `balancedImplicitAction`) using `deriv (fun z ↦ f z (n * δ)) xPrev`, together with explicit `HasDerivAt` specializations.
    - Depth-$k$ binary innovation tree `DyadicTree` (`dyadicTreeEquiv : DyadicTree k ≃ (Fin (2 ^ k - 1) → ℝ)`), recursive dyadic bridge sampler `chainlessPath`, exact variable-variance quadratic action telescoping `chainlessPath_action_eq`, exponential weight factorization `chainlessPath_exp_eq`, Jacobian telescoping `dyadicJacobianProduct_eq`, and normalized PDF identity `chainlessPath_pdf_eq`.
 
-3. **`Papers/arxiv-0905.2181/NonlinearPathIteration.lean`** (Section 2):
+3. **`Papers/arxiv_0905_2181/NonlinearPathIteration.lean`** (Section 2):
    - Nonlinear fixed-point path iteration `nonlinearPathIterate` and coupled fixed-point action factorizations (`nonlinearPathIterate_fixedPoint_exp`, `nonlinearPathIterate_fixedPoint_balancedImplicit_exp`).
    - Variable-variance sup-norm perturbation bound `chainlessPath_sub_le`, Banach contraction `contractingWith_nonlinearPathIterate_var`, and unique fixed-point existence `existsUnique_fixedPoint_balancedImplicit_var` on bounded innovation draws $|\xi_r| \le R$, instantiated on the nonlinear four-step sine drift `existsUnique_fixedPoint_sinDrift_balancedImplicit`.
    - Constant-variance contraction `contractingWith_nonlinearPathIterate`, Euler-drift convergence `existsUnique_fixedPoint_eulerDrift` under $K < 1$, and constant-variance benchmark `existsUnique_fixedPoint_sinDrift`.
 
-4. **`Papers/arxiv-0905.2181/ShipAzimuthProblem.lean`** (Sections 3–4):
+4. **`Papers/arxiv_0905_2181/ShipAzimuthProblem.lean`** (Sections 3–4):
    - Ship azimuth benchmark constants (`shipBenchmarkX₀`, `shipBenchmarkY₀`, `shipBenchmarkDX₁`, `shipBenchmarkDY₁`, `shipBenchmarkSigma`, `shipBenchmarkS`), planar azimuth map `azimuth` $\arctan(p_1 / p_0)$ with Fréchet derivative `hasFDerivAt_azimuth` and gradient norm identity `norm_sq_azimuthGrad`, recursive Markov trajectory `shipTrajectory`, noisy observation `shipObservation`, and joint product-space realization `exists_shipTrajectory_realization` / `exists_shipTrajectory_realization_benchmark`.
 
-5. **`Papers/arxiv-0905.2181/ShipAzimuthAndForwardStep.lean`** (Section 4):
+5. **`Papers/arxiv_0905_2181/ShipAzimuthAndForwardStep.lean`** (Section 4):
    - Proper planar constraint rotation `constraintRotation` / `constraintRotationEquiv`, rotated coordinates $(\eta, \eta_+)$ with zero covariance under independent equal-variance increments, linearized Gaussian fusion along $\eta$, exact linearized quadratic diagonalization `forwardStep_linearized_exponent_eq`, reference-Gaussian density identity `forwardStep_reference_density_eq`, nonlinear fixed-point posterior identities `forwardStep_fixedPoint_nonlinear_eq` / `forwardStep_fixedPoint_azimuth_eq`, correlated bivariate Gaussian law `forwardStep_hasLaw_multivariateGaussian`, and non-degenerate benchmark witnesses `shipBenchmark_forwardStep_correlated` and `exists_forwardStep_fixedPoint_azimuth_benchmark`.
 
-6. **`Papers/arxiv-0905.2181/ResamplingAndBackwardStep.lean`** (Sections 4–5):
+6. **`Papers/arxiv_0905_2181/ResamplingAndBackwardStep.lean`** (Sections 4–5):
    - Normalization-factor weights `phaseWeights`, `phasePartition`, `normalizedPhaseWeights`, Kong effective sample size bounds $1 \le \mathrm{ESS} \le M$, inverse-CDF resampling map `resampleIndex` / `resampleParticles` with exact categorical pushforward law under `uniformMeasure 0 1`, unbiased resampling expectations, multi-step cumulative phase factorization, and adaptive cumulative-weight ratio trigger `phaseWeightRatio_exceeds_iff` (`maxMinPhaseWeightRatio`).
    - Two-step Markov bridge exponent decomposition `twoStepMarkov_exponent_eq`, Stage 1 rotated constraint Gaussian fusion `backwardStageOneParams` / `backwardStageOne_exponent_eq`, Stage 2 Cartesian marginal endpoint fusion `backwardStageTwoParams` / `backwardStageTwo_plane_exponent_eq`, midpoint replacement `backwardMidpointReplacement`, iteration decomposition `backwardIterStep_stage_decomp`, marginal Gaussian laws `backwardIterStep_hasLaw_marginals`, decoupled fixed-point identity `backwardStep_fixedPoint_decoupled_eq`, and benchmark fixed-point witnesses `exists_backwardStep_fixedPoint_shipAzimuth_zero` / `exists_backwardStep_fixedPoint_shipAzimuth_nonzero`.
 
-7. **`Papers/arxiv-0905.2181/DiscriminantAndVarianceEstimation.lean`** (Section 6):
+7. **`Papers/arxiv_0905_2181/DiscriminantAndVarianceEstimation.lean`** (Section 6):
    - Orthogonal-freeze trajectory ensemble `orthogonalFreezeIncrement` / `orthogonalFreezeTrajectory` preserving linearized observation constraints along $u_n = \|g_n\|^{-1} g_n$.
    - Variance-ratio discriminant $D$ (`discriminant`, `discriminantVec`), telescoping numerator formula, deterministic bounds $0 \le D \le J - 1$, scale invariance, exact expectation $\mathbb{E}[D] = 1$ under i.i.d. $\mathcal{N}(0, \sigma)$ second-difference innovations for all $J \ge 2$ (`integral_discriminant_forty` at $J = 40$), and multi-run empirical mean $\bar{D}_L$ unbiasedness and $O(1/L)$ variance bound.
    - Maximum-likelihood variance estimator `sigmaMLE`, global Gaussian likelihood optimality `prod_gaussianPDFReal_le_sigmaMLE` (and strict uniqueness `prod_gaussianPDFReal_lt_sigmaMLE`), exact mean $\mathbb{E}[\hat{\sigma}] = \sigma$, exact variance $2\sigma^2 / n$, and $n = 160$ standard deviation $\sqrt{1/80}\,\sigma \in (0.11\,\sigma, 0.112\,\sigma)$.
 
-8. **`Papers/arxiv-0905.2181/Errata.lean`** (Formalization notes verification):
+8. **`Papers/arxiv_0905_2181/Errata.lean`** (Formalization notes verification):
    - Formal definitions of the printed expressions and verified Lean counterexamples for the five typographical and algebraic items documented in `## Formalization Notes`.
 
 ## Scope Notes

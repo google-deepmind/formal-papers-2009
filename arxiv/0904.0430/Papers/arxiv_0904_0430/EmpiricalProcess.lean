@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -29,7 +29,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
 # Empirical Process Concentration and Dyadic Chaining
 
 This module formalizes the scalar empirical process concentration theory from Appendix B.1
-(Lemma 1) of `arXiv:0904.0430v1` under standard Lean axioms.
+(Lemma 1) of `arXiv:0904.0430v2` under standard Lean axioms.
 
 ## Main declarations
 
@@ -55,7 +55,7 @@ This module formalizes the scalar empirical process concentration theory from Ap
 
 ## Formalization notes
 
-* In Appendix B.1, Lemma 1 of `arXiv:0904.0430v1`, second-moment `Var`/`Cov` bounds alone do not
+* In Appendix B.1, Lemma 1 of `arXiv:0904.0430v2`, second-moment `Var`/`Cov` bounds alone do not
   guarantee finite exponential moments or a uniform sub-Gaussian scale without a uniform
   boundedness / sub-exponential envelope, and the range `λ ≤ λ*_1 √N` requires positivity
   `0 < λ ≤ λ*_1 √N`. Counterexamples are formalized in

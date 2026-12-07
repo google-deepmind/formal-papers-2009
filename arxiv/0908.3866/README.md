@@ -1,5 +1,7 @@
 # Pythagorean Triangles with Repeated Digits — Different Bases (`arXiv:0908.3866v1`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 ## Formalization Notes
 
 All mathematical definitions, parametric formulas, theorems (Theorems 1–5), infinite parametric families ($F_1, F_2, S_1, S_2, U$), and corollaries in `main.tex` (`arXiv:0908.3866v1`) are mathematically sound and formalized as stated under standard Lean axioms.
@@ -25,21 +27,21 @@ This formalization covers all definitions, remarks, parametric formulas, main th
 
 ## Module Overview
 
-- [`Papers/arxiv-0908.3866/Defs.lean`](Papers/arxiv_0908_3866/Defs.lean):
+- [`Papers/arxiv_0908_3866/Defs.lean`](Papers/arxiv_0908_3866/Defs.lean):
   - `repdigit b d k`: the base-`b` repeated-digit integer $d_{k,b} = d(b^{k-1} + \dots + b + 1) = d \cdot \mathrm{repunit}(b, k)$ (Section 2, Notation).
   - `IsType1Triangle k b d` ($T_1(k,b,d)$) and `IsType2Triangle k b d` ($T_2(k,b,d)$): Type 1 and Type 2 repeated-digit Pythagorean triangles with $b \ge 3$, $2 \le d \le b - 1$, $k \ge 2$ (Section 2, Definition 2).
   - `zerger_triple_isType1Triangle`: verification that $(216, 630, 666)$ realizes $T_1(3, 10, 6)$ (Section 1).
   - `IsType1Triangle.not_coprime_sides`, `IsType2Triangle.not_coprime_sides`: non-primitivity of all $T_1(k,b,d)$ and $T_2(k,b,d)$ triangles (Section 1).
   - `pythagoreanTriple_ne_one`, `pythagoreanTriple_leg_ne`, `pythagoreanTriple_leg_unique`, `pythagoreanTriple_hyp_unique`: non-unit sides, non-isosceles property, and two-side determination of positive Pythagorean triples (Section 2, Remarks 1 & 2).
   - `pythagoreanTriple_pos_classification`: positive-integer parametric representation $(a, b, c) = (\delta(m^2 - n^2), \delta(2mn), \delta(m^2 + n^2))$ up to leg swap with $\delta \ge 1$, $m > n \ge 1$, $\gcd(m, n) = 1$, and $m + n \equiv 1 \pmod 2$ (Section 4, Equation (1)).
-- [`Papers/arxiv-0908.3866/BaseFour.lean`](Papers/arxiv_0908_3866/BaseFour.lean):
+- [`Papers/arxiv_0908_3866/BaseFour.lean`](Papers/arxiv_0908_3866/BaseFour.lean):
   - `no_type2_base_four` (**Theorem 1**): no Type 2 triangle $T_2(k, 4, d)$ exists.
   - `type1_base_four_iff`, `type1_base_four_unique_sides` (**Theorem 2**): $T_1(2, 4, 3)$ with side lengths $(9, 12, 15)$ is the unique Type 1 triangle $T_1(k, 4, d)$.
-- [`Papers/arxiv-0908.3866/BaseThreeAndSmallDigits.lean`](Papers/arxiv_0908_3866/BaseThreeAndSmallDigits.lean):
+- [`Papers/arxiv_0908_3866/BaseThreeAndSmallDigits.lean`](Papers/arxiv_0908_3866/BaseThreeAndSmallDigits.lean):
   - `no_type2_base_three` (**Theorem 3**): no Type 2 triangle $T_2(k, 3, d)$ exists.
   - `no_type1_base_three` (**Theorem 4**): no Type 1 triangle $T_1(k, 3, d)$ exists.
   - `no_type2_exp_two_digit_le_four` (**Theorem 5**): no Type 2 triangle $T_2(2, b, d)$ exists when $2 \le d \le 4$.
-- [`Papers/arxiv-0908.3866/FamiliesAndCorollaries.lean`](Papers/arxiv_0908_3866/FamiliesAndCorollaries.lean):
+- [`Papers/arxiv_0908_3866/FamiliesAndCorollaries.lean`](Papers/arxiv_0908_3866/FamiliesAndCorollaries.lean):
   - `basic_principle`: $(r^2 - q^2)^2 + (2rq)^2 = (r^2 + q^2)^2$ (Section 6, Basic Principle).
   - `familyF1_isType2Triangle`, `familyF2_isType2Triangle`, `familyS1_isType1Triangle`, `familyS2_isType1Triangle`, `familyU_isType1Triangle`: the five infinite parametric families $F_1, F_2, S_1, S_2, U$ for $k = 2$, together with concrete non-vacuity witnesses (Section 6).
   - `exists_type1_exp_two_of_odd`, `exists_type1_exp_two_of_even`, `no_type1_exp_two_digit_two`, `no_type1_exp_two_digit_four`, `exists_type2_exp_two_of_odd`, `exists_type2_exp_two_of_even`: existence and non-existence corollaries for $k = 2$ (Section 7).

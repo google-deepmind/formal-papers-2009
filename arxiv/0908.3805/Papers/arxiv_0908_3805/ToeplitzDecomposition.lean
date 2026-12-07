@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yurii Savchuk and Konrad Schmüdgen,
-   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v1),
+   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v2),
    https://arxiv.org/abs/0908.3805 (published in Proc. Amer. Math. Soc. 138 (2010), no. 4,
    1243–1248). Original paper copyright (c) 2009 the authors, licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5–6
@@ -25,7 +25,7 @@ This module formalizes the structural Toeplitz-plus-finite-rank decomposition of
 shift $*$-algebra $\mathcal{X} = \pi_0(\mathcal{A}) \subseteq \mathcal{B}(\ell^2(\mathbb{N}_0))$,
 its infinite-matrix characterization, its operator-valued generalization on
 $\ell^2(\mathbb{N}_0, \mathcal{H})$, and the finite/tail Hilbert direct-sum block splitting from
-Savchuk and Schmüdgen (`arXiv:0908.3805v1`):
+Savchuk and Schmüdgen (`arXiv:0908.3805v2`):
 
 1. **Toeplitz-plus-finite-matrix decomposition**: $\mathcal{X} = \mathcal{T}_p + \mathcal{F}$,
    where $\mathcal{T}_p$ consists of Toeplitz operators with Laurent polynomial symbols and
@@ -76,7 +76,7 @@ Savchuk and Schmüdgen (`arXiv:0908.3805v1`):
 
 ## Source correspondence
 
-- `arXiv:0908.3805v1`, Section 2 (Lemma 1):
+- `arXiv:0908.3805v2`, Section 2 (Lemma 1):
   `Papers.«arxiv-0908.3805».laurentToeplitzOps`,
   `Papers.«arxiv-0908.3805».laurentToeplitzHardyOps`,
   `Papers.«arxiv-0908.3805».mem_laurentToeplitzOps_iff_conj_hardy`,
@@ -86,7 +86,7 @@ Savchuk and Schmüdgen (`arXiv:0908.3805v1`):
   `Papers.«arxiv-0908.3805».star_unilateralShift_mul_mem_laurentToeplitzOps_add_finiteMatrixOps`,
   `Papers.«arxiv-0908.3805».toeplitzShiftStarAlg_eq_laurentToeplitzOps_add_finiteMatrixOps`,
   `Papers.«arxiv-0908.3805».mem_toeplitzShiftStarAlg_iff_exists_toeplitz_add_finite`.
-- `arXiv:0908.3805v1`, Section 2 (Eq. (4), Eq. (5), Eq. (6)):
+- `arXiv:0908.3805v2`, Section 2 (Eq. (4), Eq. (5), Eq. (6)):
   `Papers.«arxiv-0908.3805».mem_toeplitzShiftStarAlg_iff_matrixRep`,
   `Papers.«arxiv-0908.3805».lpSplitEquiv`, `Papers.«arxiv-0908.3805».lpSplitConj`,
   `Papers.«arxiv-0908.3805».lpSplitUnconj`,
@@ -96,7 +96,7 @@ Savchuk and Schmüdgen (`arXiv:0908.3805v1`):
   `Papers.«arxiv-0908.3805».lpSplitConj_eq_blockOp_of_eq_star_toLaurent_mul_self_scalar`,
   `Papers.«arxiv-0908.3805».lpSplitUnconj_blockOp_mem_toeplitzShiftStarAlg_and_lowerTriangular`,
   `lpSplitUnconj_blockOp_scalar_mem_toeplitzShiftStarAlg_and_lowerTriangular`.
-- `arXiv:0908.3805v1`, Section 3, Remark 3:
+- `arXiv:0908.3805v2`, Section 3, Remark 3:
   `Papers.«arxiv-0908.3805».lpOpEntry`, `Papers.«arxiv-0908.3805».IsLowerBlockTriangularSeqOp`,
   `Papers.«arxiv-0908.3805».operatorToeplitzStarAlg`,
   `Papers.«arxiv-0908.3805».mem_operatorToeplitzStarAlg_iff_exists_toeplitzSeqOp_add_finite`,

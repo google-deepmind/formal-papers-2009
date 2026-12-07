@@ -1,5 +1,7 @@
 # Formalization of `arXiv:0903.4440v1`: Integration of the Plebański Equation
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of A. N. Leznov, *To the question of the integration of Plebansky Equation*, [`arXiv:0903.4440v1`](https://arxiv.org/abs/0903.4440), built against the compiled source `main.tex` (lines `1–518` strictly up to `\end{document}`).
 
 ## Source & Attribution

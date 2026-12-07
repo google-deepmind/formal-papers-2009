@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Liu Weihua, Wu Junde, "On supremum of
-   bounded quantum observable", arXiv:0904.3954 (v1), https://arxiv.org/abs/0904.3954, DOI:
+   bounded quantum observable", arXiv:0904.3954 (v2), https://arxiv.org/abs/0904.3954, DOI:
    https://doi.org/10.1063/1.3204082. Original paper copyright (c) 2009 the author(s), licensed
    under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties
    (see https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -46,7 +46,7 @@ with infima and suprema, on orthogonal projections).
 ## Source correspondence
 
 Corresponds to Section 1 of Liu Weihua and Wu Junde, "On supremum of bounded quantum
-observable", `arXiv:0904.3954v1` (`main.tex`, lines 36–106):
+observable", `arXiv:0904.3954v2` (`main.tex`, lines 36–106):
 - Definitions of `P_A`, `N_A`, `≤`, `≼`, `P ∧ Q`, `P ∨ Q` (lines 38–66):
   `rangeProj`, `nullProj`, `logicLE`, `projInf`, `projSup`.
 - Lemma 1.1 (lines 95–96): `eq_mul_rangeProj_of_logicLE`.

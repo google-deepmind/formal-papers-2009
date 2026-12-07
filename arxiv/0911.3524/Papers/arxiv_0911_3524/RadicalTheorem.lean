@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -23,7 +23,7 @@ import Mathlib.RingTheory.Nilpotent.Lemmas
 # Main Radical Theorem and Corollaries for Symmetric Cellular Algebras
 
 Formalizes Theorem 4.2 (items (1)–(4)) and Corollaries 4.3 and 4.4 of Section 4
-of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`,
+of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v3`,
 `main.tex:516-660`), proved under standard Lean axioms on canonical `Mathlib`, `TauCeti`, and
 `PaperLib` carriers (`Algebra.WeakCellularBasis`, `LinearMap.IsSymmetricPerfTrace`, `Ideal`,
 `Ring.jacobson`).
@@ -50,7 +50,7 @@ of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`,
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 4, lines 516–660):
+* `main.tex` (`arXiv:0911.3524v3`, Section 4, lines 516–660):
   * Theorem 4.2 (`main.tex:517-630`), Corollary 4.3 (`main.tex:634-644`),
     Corollary 4.4 (`main.tex:646-660`).
 -/

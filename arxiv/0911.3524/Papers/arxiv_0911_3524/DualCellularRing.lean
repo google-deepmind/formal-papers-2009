@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -25,7 +25,7 @@ import Mathlib.RingTheory.TensorProduct.Basic
 # Reduced-Ring Dual Cellularity and Double-Dual Identities
 
 Formalizes the remaining Section 3 results of Yanbo Li, *Radicals of symmetric
-cellular algebras* (`arXiv:0911.3524v1`), proved under standard Lean axioms on canonical
+cellular algebras* (`arXiv:0911.3524v3`), proved under standard Lean axioms on canonical
 `Mathlib`, `TauCeti`, and `PaperLib` carriers (`Algebra.WeakCellularBasis`,
 `LinearMap.IsSymmetricPerfTrace`, `TensorProduct`).
 
@@ -52,7 +52,7 @@ cellular algebras* (`arXiv:0911.3524v1`), proved under standard Lean axioms on c
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 3, lines 332–471):
+* `main.tex` (`arXiv:0911.3524v3`, Section 3, lines 332–471):
   * Lemma 3.2 Step 1 (`main.tex:332-343`) over reduced commutative rings and when
     $2 \in R^\times$
   * Dual Gram matrix symmetry and double-dual identities (`main.tex:370-374`)

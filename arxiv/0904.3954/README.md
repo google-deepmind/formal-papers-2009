@@ -1,18 +1,20 @@
-# On Supremum of Bounded Quantum Observable (`arXiv:0904.3954v1`)
+# On Supremum of Bounded Quantum Observable (`arXiv:0904.3954v2`)
+
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 ## Source & Attribution
 
 - **Title**: *On supremum of bounded quantum observable*
 - **Author(s)**: Liu Weihua, Wu Junde
 - **Copyright**: Copyright © 2009 Liu Weihua, Wu Junde (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0904.3954 (`arXiv:0904.3954v1`); DOI: https://doi.org/10.1063/1.3204082; J. Math. Phys. 50, 083513,2009
+- **Source**: https://arxiv.org/abs/0904.3954 (`arXiv:0904.3954v2`); DOI: https://doi.org/10.1063/1.3204082; J. Math. Phys. 50, 083513,2009
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
-This Lean 4 formalization proves all mathematical definitions, lemmas, and theorems in Sections 1–3 of *On supremum of bounded quantum observable* (`arXiv:0904.3954v1`) unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). It is built on `Mathlib` bounded operators and orthogonal projections (`IsStarProjection`, `selfAdjoint (H →L[ℂ] H)`), `TauCeti` projection-valued measures (`TauCeti.ProjValMeasure`), and real spectral measures (`ContinuousLinearMap.realSpectralPVM`, `LinearPMap.realSpectralPVM`).
+This Lean 4 formalization proves all mathematical definitions, lemmas, and theorems in Sections 1–3 of *On supremum of bounded quantum observable* (`arXiv:0904.3954v2`) unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). It is built on `Mathlib` bounded operators and orthogonal projections (`IsStarProjection`, `selfAdjoint (H →L[ℂ] H)`), `TauCeti` projection-valued measures (`TauCeti.ProjValMeasure`), and real spectral measures (`ContinuousLinearMap.realSpectralPVM`, `LinearPMap.realSpectralPVM`).
 
 Formalized results include:
 
@@ -25,7 +27,7 @@ Remark 3.3 in Section 3 is an informal physical interpretation of Theorem 3.2 an
 ## Module Structure
 
 - `Papers/arxiv-0904.3954.lean`: root module importing all four sub-modules.
-- `Papers/arxiv-0904.3954/Basic.lean`: orthogonal projection lattice (`projInf`, `projSup`), range and null projections (`rangeProj`, `nullProj`), Gudder's logic order (`logicLE`), Lemma 1.1, Lemma 1.2, and the operator identities of Lemma 1.3.
-- `Papers/arxiv-0904.3954/SpectralDecomposition.lean`: truncated identity Borel symbol (`truncIdSymbol`), spectral identities of Lemma 1.3, Lemma 2.1 (`restrictedPVM`), Gudder's spectral characterization of `logicLE`, and Lemma 2.2.
-- `Papers/arxiv-0904.3954/SupremumSpectralMeasure.lean`: off-zero spectral orthogonality (`SpectralDisjointOffZero`), piecewise projection construction (`supProj`), strong countable additivity and spectral measure packaging (`supPVM`, Lemma 2.3), and the generated observable `supObservable` with `realSpectralPVM_supObservable`.
-- `Papers/arxiv-0904.3954/MainResults.lean`: logic supremum predicate (`IsLogicSup`), Theorems 3.1 and 3.2, and concrete 2-dimensional verification examples.
+- `Papers/arxiv_0904_3954/Basic.lean`: orthogonal projection lattice (`projInf`, `projSup`), range and null projections (`rangeProj`, `nullProj`), Gudder's logic order (`logicLE`), Lemma 1.1, Lemma 1.2, and the operator identities of Lemma 1.3.
+- `Papers/arxiv_0904_3954/SpectralDecomposition.lean`: truncated identity Borel symbol (`truncIdSymbol`), spectral identities of Lemma 1.3, Lemma 2.1 (`restrictedPVM`), Gudder's spectral characterization of `logicLE`, and Lemma 2.2.
+- `Papers/arxiv_0904_3954/SupremumSpectralMeasure.lean`: off-zero spectral orthogonality (`SpectralDisjointOffZero`), piecewise projection construction (`supProj`), strong countable additivity and spectral measure packaging (`supPVM`, Lemma 2.3), and the generated observable `supObservable` with `realSpectralPVM_supObservable`.
+- `Papers/arxiv_0904_3954/MainResults.lean`: logic supremum predicate (`IsLogicSup`), Theorems 3.1 and 3.2, and concrete 2-dimensional verification examples.

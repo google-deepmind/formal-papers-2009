@@ -1,5 +1,7 @@
 # Formalization of arXiv:0910.3241 — *Interpolation and Iteration for Nonlinear Filters*
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 - **Paper**: Alexandre J. Chorin and Xuemin Tu, *Interpolation and Iteration for Nonlinear Filters* ([arXiv:0910.3241](https://arxiv.org/abs/0910.3241), `arXiv:0910.3241v1`)
 - **Umbrella module**: `Papers/arxiv-0910.3241.lean` (`Papers.arxiv_0910_3241`)
 - **Dependencies**: `Mathlib`, `TauCeti`, and reusable filtering, SDE, and Cholesky modules in `PaperLib`

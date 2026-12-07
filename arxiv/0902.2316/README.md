@@ -1,14 +1,16 @@
 # On Weak Isometries of Preparata Codes
 
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Ivan Yu. Mogilnykh, *"On weak isometries of Preparata codes"*
-(`arXiv:0902.2316v1`), under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
+(`arXiv:0902.2316v3`), under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Source & Attribution
 
 - **Title**: *On weak isometries of Preparata codes*
 - **Author(s)**: Ivan Yu. Mogilnykh
 - **Copyright**: Copyright © 2009 Ivan Yu. Mogilnykh (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0902.2316 (`arXiv:0902.2316v1`); arXiv cs.IT (2009)
+- **Source**: https://arxiv.org/abs/0902.2316 (`arXiv:0902.2316v3`); arXiv cs.IT (2009)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
@@ -16,7 +18,7 @@ Lean 4 formalization of Ivan Yu. Mogilnykh, *"On weak isometries of Preparata co
 ## Mathematical Scope
 
 This formalization covers all definitions, lemmas, theorems, and corollaries of
-`arXiv:0902.2316v1` under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`),
+`arXiv:0902.2316v3` under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`),
 with zero external megatheorems and zero unproved hypotheses:
 
 1. **Section 1 — Binary codes, minimal distance graphs, weak isometries, and metrical rigidity**:

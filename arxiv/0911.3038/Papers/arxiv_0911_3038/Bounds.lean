@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Daan van Berkel, "On a curious property of
-   3435", arXiv:0911.3038 (v1), https://arxiv.org/abs/0911.3038. Original paper copyright (c)
+   3435", arXiv:0911.3038 (v2), https://arxiv.org/abs/0911.3038. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -23,7 +23,7 @@ import Mathlib.Data.Nat.Digits.Lemmas
 # Upper Bounds and Finiteness of Munchausen Numbers
 
 This module formalizes the analytic inequalities and finiteness proposition from Daan van Berkel's
-*On a curious property of 3435* (`arXiv:0911.3038v1`).
+*On a curious property of 3435* (`arXiv:0911.3038v2`).
 
 Specifically:
 1. Monotonicity of $x \mapsto x^x$ on $[\exp(-1), \infty)$ via its derivative $x^x(\log x + 1)$,

@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Michael Gekhtman, Michael Shapiro,
    Alexander Stolin, Alek Vainshtein, "Poisson structures compatible with the cluster algebra
-   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v1),
+   structure in Grassmannians", arXiv:0909.0361 (arXiv:0909.0361v2),
    https://arxiv.org/abs/0909.0361, DOI: https://doi.org/10.1007/s11005-012-0547-8. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5-6 of
@@ -25,7 +25,7 @@ Formalization of polynomial matrix gradients, the Sklyanin Poisson-Lie brackets 
 and $\{-, -\}_{R_S}$ on `TauCeti.SpecialLinear.coordinateHopfAlgebra K n`, their entrywise
 coordinate formulas, Casimir centrality of $\det X$, and Poisson-Hopf compatibility with matrix
 comultiplication from Section 3 of Gekhtman, Shapiro, Stolin, and Vainshtein
-(`arXiv:0909.0361v1`), proved under standard Lean axioms.
+(`arXiv:0909.0361v2`), proved under standard Lean axioms.
 
 ## Main declarations
 

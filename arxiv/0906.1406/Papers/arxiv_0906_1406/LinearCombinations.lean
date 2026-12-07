@@ -3,7 +3,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Shifang Zhang and Junde Wu,
    "The Drazin inverse of the linear combinations of two idempotents in the Banach algebra",
-   arXiv:0906.1406 (v1), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
+   arXiv:0906.1406 (v3), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
    author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided
    without warranties (see Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -15,11 +15,11 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module
 
 /-!
-# Drazin Inverses of Linear Combinations of Two Idempotents (`arXiv:0906.1406v1`)
+# Drazin Inverses of Linear Combinations of Two Idempotents (`arXiv:0906.1406v3`)
 
 This module formalizes the main closed-form Drazin-inverse formulas, Drazin-index bounds, and
 exact unit-index and maximum-index criteria for linear combinations $a P + b Q$ of two idempotents
-$P, Q$ with nonzero scalars $a, b$ from Section 2 of `arXiv:0906.1406v1` (Shifang Zhang and Junde
+$P, Q$ with nonzero scalars $a, b$ from Section 2 of `arXiv:0906.1406v3` (Shifang Zhang and Junde
 Wu, *The Drazin inverse of the linear combinations of two idempotents in the Banach algebra*):
 
 1. **Zero sandwich product ($P Q P = 0$)**: $a P + b Q$ is group invertible ($\mathrm{ind}(a P +
@@ -78,7 +78,7 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0906.1406v1`):
+* `main.tex` (`arXiv:0906.1406v3`):
   - Theorem 2.1, lines 119–182 ($P Q P = 0$):
     `IsIdempotentElem.isDrazinInverseOf_smul_add_of_mul_self_eq_zero`,
     `IsIdempotentElem.isGroupInvertible_smul_add_of_mul_self_eq_zero`,

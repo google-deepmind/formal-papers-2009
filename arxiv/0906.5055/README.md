@@ -1,5 +1,7 @@
 # Spectra of Upper-triangular Operator Matrix (`arXiv:0906.5055v1`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Zhang Shifang, Zhong Huaijie, and Wu Junde, *"Spectra of Upper-triangular Operator Matrix"*, proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Formalization Notes
@@ -96,19 +98,19 @@ satisfies $\sigma_*(M_C) \subseteq \sigma_*(A) \cup \sigma_*(B)$ for many operat
 | File | Description |
 |:--- |:--- |
 | `Papers/arxiv-0906.5055.lean` | Umbrella module re-exporting all 13 paper modules |
-| `Papers/arxiv-0906.5055/Defs.lean` | $M_C$, 27 operator classes, 32 spectra, $S(T)$, conjugation invariance, chains (1)–(6), Banach-transpose dualities |
-| `Papers/arxiv-0906.5055/DrazinAscentDescent.lean` | Iterated corners of $M_C^n$, Lemmas 2.1, 2.2, 2.4(iv), 2.5, 2.6(i)–(iv), 2.7(i)–(ii) |
-| `Papers/arxiv-0906.5055/SVEPAndPoles.lean` | Lemmas 2.3, 2.9(i)–(ii), 2.10, and SVEP defect inclusions for $M_C$ and $M_C^*$ |
-| `Papers/arxiv-0906.5055/SemiFredholmBlocks.lean` | Parametrix characterizations of $\Phi_l$/$\Phi_r$, Lemmas 2.4(i)–(iii), 2.7(v)–(xii), 2.8(i)–(iv) |
-| `Papers/arxiv-0906.5055/SpectraStructure.lean` | Lemmas 2.4(v), 2.7(iii)–(iv), Intro Eqs. (1)–(6), and Theorems 3.1–3.7 |
-| `Papers/arxiv-0906.5055/PolynomialHullAndHoles.lean` | $\eta(K)$ and `filledHull` equivalence, hole predicates, boundary inclusions, $\sigma_{lD}$/$\sigma_{rD}$ duality, Proposition 4.2 |
-| `Papers/arxiv-0906.5055/FillingInHoles.lean` | Intro Eqs. (10)–(12) and Theorem 4.1 (`theorem4_1_i`, `theorem4_1_ii`, `theorem4_1_tfae`, `theorem4_1`) |
-| `Papers/arxiv-0906.5055/FillingInHolesHulls.lean` | Theorems 4.3, 4.4, and 4.5 (with counterexamples and defect-localization repairs for 4.3(iii) and 4.4(ii)) |
-| `Papers/arxiv-0906.5055/ExamplesHelpers.lean` | `L2`, `L2Prod`, Hilbert-space isometry/coisometry/quasinilpotent helpers, `lpInject`, even/odd shifts |
-| `Papers/arxiv-0906.5055/ExamplesA.lean` | Examples 5.1, 5.2, 5.3 and the Intro Eq. (9) counterexample |
-| `Papers/arxiv-0906.5055/ExamplesA2.lean` | Examples 5.4 (counterexample, repair, and part (ii)) and 5.5 |
-| `Papers/arxiv-0906.5055/ExamplesB1.lean` | Examples 5.6(i)–(iii) and 5.7(i)–(v) |
-| `Papers/arxiv-0906.5055/ExamplesB2.lean` | Point spectrum `pointSpec` and Examples 5.8, 5.9, and 5.10 |
+| `Papers/arxiv_0906_5055/Defs.lean` | $M_C$, 27 operator classes, 32 spectra, $S(T)$, conjugation invariance, chains (1)–(6), Banach-transpose dualities |
+| `Papers/arxiv_0906_5055/DrazinAscentDescent.lean` | Iterated corners of $M_C^n$, Lemmas 2.1, 2.2, 2.4(iv), 2.5, 2.6(i)–(iv), 2.7(i)–(ii) |
+| `Papers/arxiv_0906_5055/SVEPAndPoles.lean` | Lemmas 2.3, 2.9(i)–(ii), 2.10, and SVEP defect inclusions for $M_C$ and $M_C^*$ |
+| `Papers/arxiv_0906_5055/SemiFredholmBlocks.lean` | Parametrix characterizations of $\Phi_l$/$\Phi_r$, Lemmas 2.4(i)–(iii), 2.7(v)–(xii), 2.8(i)–(iv) |
+| `Papers/arxiv_0906_5055/SpectraStructure.lean` | Lemmas 2.4(v), 2.7(iii)–(iv), Intro Eqs. (1)–(6), and Theorems 3.1–3.7 |
+| `Papers/arxiv_0906_5055/PolynomialHullAndHoles.lean` | $\eta(K)$ and `filledHull` equivalence, hole predicates, boundary inclusions, $\sigma_{lD}$/$\sigma_{rD}$ duality, Proposition 4.2 |
+| `Papers/arxiv_0906_5055/FillingInHoles.lean` | Intro Eqs. (10)–(12) and Theorem 4.1 (`theorem4_1_i`, `theorem4_1_ii`, `theorem4_1_tfae`, `theorem4_1`) |
+| `Papers/arxiv_0906_5055/FillingInHolesHulls.lean` | Theorems 4.3, 4.4, and 4.5 (with counterexamples and defect-localization repairs for 4.3(iii) and 4.4(ii)) |
+| `Papers/arxiv_0906_5055/ExamplesHelpers.lean` | `L2`, `L2Prod`, Hilbert-space isometry/coisometry/quasinilpotent helpers, `lpInject`, even/odd shifts |
+| `Papers/arxiv_0906_5055/ExamplesA.lean` | Examples 5.1, 5.2, 5.3 and the Intro Eq. (9) counterexample |
+| `Papers/arxiv_0906_5055/ExamplesA2.lean` | Examples 5.4 (counterexample, repair, and part (ii)) and 5.5 |
+| `Papers/arxiv_0906_5055/ExamplesB1.lean` | Examples 5.6(i)–(iii) and 5.7(i)–(v) |
+| `Papers/arxiv_0906_5055/ExamplesB2.lean` | Point spectrum `pointSpec` and Examples 5.8, 5.9, and 5.10 |
 
 General Banach-space local spectral theory used in this formalization (the single-valued extension property `ContinuousLinearMap.HasSVEPAt`, `ContinuousLinearMap.HasSVEP`, and `ContinuousLinearMap.svepDefectSet`, analytic cores, hyperranges, and SVEP ascent/descent consequences) is formalized in `PaperLib.Analysis.Fredholm.SingleValuedExtension`.
 

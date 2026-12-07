@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -61,7 +61,7 @@ whereas `(D, i)` fails the dual anti-involution congruence at cell `1 : Fin 3`.
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 3):
+* `main.tex` (`arXiv:0911.3524v3`, Section 3):
   * Lemma 3.2 (`main.tex:332-364`, Step 1 `main.tex:342-344`): genuine-carrier
     counterexample over `[CommRing R]` when `τ ∘ i ≠ τ` (see
     `Papers/arxiv-0911.3524/README.md`, `## Formalization Notes`).

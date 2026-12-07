@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Moa Apagodu, "Series Evaluation of a
-   Quartic Integral", arXiv:0907.4056 (v1), https://arxiv.org/abs/0907.4056v1. Public domain
+   Quartic Integral", arXiv:0907.4056 (v3), https://arxiv.org/abs/0907.4056v3. Public domain
    dedication under CC Public Domain (https://creativecommons.org/licenses/publicdomain/),
    provided without warranties. Modifications: formalized in Lean 4; no endorsement by the
    original authors is implied. See README.md.
@@ -54,7 +54,7 @@ determine the coefficients and close the non-circular Almkvist–Zeilberger powe
 
 ## Source correspondence
 
-Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v1`
+Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v3`
 (`main.tex`), Proofs of Theorem 2 (lines 108–120) and Theorem 3
 (lines 166–184): annihilating ODEs (`quarticIntegral_ode`, `trinomialIntegral_ode`, and
 `trinomialIntegral_literal_ode_ne_zero`), ODE-to-recurrence translation

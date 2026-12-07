@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yurii Savchuk and Konrad Schmüdgen,
-   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v1),
+   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v2),
    https://arxiv.org/abs/0908.3805 (published in Proc. Amer. Math. Soc. 138 (2010), no. 4,
    1243–1248). Original paper copyright (c) 2009 the authors, licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5–6
@@ -18,7 +18,7 @@ import TauCeti.Analysis.Normed.Lp.MapCLM
 /-!
 # Explicit Infinite-Matrix LU vs. UL Cholesky Comparison in the Shift $*$-Algebra
 
-This module formalizes Section 3, Remark 1 of Savchuk and Schmüdgen (`arXiv:0908.3805v1`),
+This module formalizes Section 3, Remark 1 of Savchuk and Schmüdgen (`arXiv:0908.3805v2`),
 exhibiting an explicit positive element $X = Y_1^* Y_1$ in the unilateral-shift $*$-algebra
 $\mathcal{X} = \pi_0(\mathcal{A}) \subseteq \mathcal{B}(\ell^2(\mathbb{N}_0))$ for which:
 
@@ -57,7 +57,7 @@ $\mathcal{X} = \pi_0(\mathcal{A}) \subseteq \mathcal{B}(\ell^2(\mathbb{N}_0))$ f
 
 ## Source correspondence
 
-- `arXiv:0908.3805v1`, Section 3, Remark 1 (pp. 5–6):
+- `arXiv:0908.3805v2`, Section 3, Remark 1 (pp. 5–6):
   `Papers.«arxiv-0908.3805».eventually_diag_const_of_mem_toeplitzShiftStarAlg`,
   `Papers.«arxiv-0908.3805».IsUpperTriangularSeqOp`, `Papers.«arxiv-0908.3805».remk1ElemY1`,
   `Papers.«arxiv-0908.3805».remk1OpY1`, `Papers.«arxiv-0908.3805».remk1ElemX`,

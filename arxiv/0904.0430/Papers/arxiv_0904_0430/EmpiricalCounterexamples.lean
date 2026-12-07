@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -19,7 +19,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 # Sharpness Counterexamples for NGCA Empirical Concentration and Sampling
 
 This module formalizes counterexamples demonstrating the necessity of uniform boundedness and
-positive scale-parameter bounds (`λ > 0`) in Lemma 1 and Theorem 2 of `arXiv:0904.0430v1`, together
+positive scale-parameter bounds (`λ > 0`) in Lemma 1 and Theorem 2 of `arXiv:0904.0430v2`, together
 with the i.i.d. uniform cube direction alignment bound and counterexample for Appendix C, under
 standard Lean axioms.
 
@@ -42,14 +42,14 @@ standard Lean axioms.
 
 ## Source correspondence
 
-* `arXiv:0904.0430v1`, Appendix B.1, Lemma 1 and Section 2.2, Theorem 2: sharpness counterexamples
+* `arXiv:0904.0430v2`, Appendix B.1, Lemma 1 and Section 2.2, Theorem 2: sharpness counterexamples
   for uniform envelope hypotheses and `λ > 0` range guards.
-* `arXiv:0904.0430v1`, Appendix C, Choice of parameters (i) (lines 1903–1909): `uniformCubeMeasure`,
+* `arXiv:0904.0430v2`, Appendix C, Choice of parameters (i) (lines 1903–1909): `uniformCubeMeasure`,
   `prob_abs_normalizeDirection_coord_ge_le`, `uniformCubeMeasure_prob_lt_inv_sqrt_of_d25`.
 
 ## Formalization notes
 
-* In `arXiv:0904.0430v1`, second-moment bounds alone do not yield exponential concentration without
+* In `arXiv:0904.0430v2`, second-moment bounds alone do not yield exponential concentration without
   uniform envelope hypotheses (`exists_heavyNGCA_not_integrable_exp`,
   `exists_bounded_unit_variance_mgf_gt`), `λ ≤ λ*_1 √N` requires positivity `λ > 0`
   (`not_bddBelow_deltaN_unconstrained`, `lemma1_tail_fails_of_neg_lam`), and for i.i.d.

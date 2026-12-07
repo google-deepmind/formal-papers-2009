@@ -1,5 +1,7 @@
 # Taylor Expansion and Discretization Errors in Gaussian Beam Superposition (`arXiv:0908.3416v2`)
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Complete Lean 4 formalization of Mohammad Motamed and Olof Runborg, *"Taylor Expansion and Discretization Errors in Gaussian Beam Superposition"* (`arXiv:0908.3416v2`, submitted 2010-02-04; source file `gb_arXiv2.tex`), proved entirely **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s, zero additional axioms, and zero unproved hypothesis assumptions.
 
 ## Formalization Notes

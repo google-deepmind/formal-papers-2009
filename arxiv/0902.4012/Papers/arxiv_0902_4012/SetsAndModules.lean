@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work): Adapted (AI-generated Lean 4 formalization) from:
-Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v2),
-https://arxiv.org/abs/0902.4012v2. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
+Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v5),
+https://arxiv.org/abs/0902.4012v5. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
 under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
 Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
 statements and proofs translated and formalized in Lean 4; no endorsement by the original author is
@@ -24,7 +24,7 @@ import Papers.arxiv_0902_4012.EnvelopingGroupoid
 This module formalizes the complete characterizations of ${\bf Set}$-Frobenius and
 ${}_R\mathcal M$-Frobenius small categories, discrete categories, groups, and monoids from the
 Introduction and Section 3 of Alexandru Chirvasitu, *When is the diagonal functor Frobenius?*
-(`arXiv:0902.4012v2`), over an arbitrary (not necessarily commutative) ring `R`.
+(`arXiv:0902.4012v5`), over an arbitrary (not necessarily commutative) ring `R`.
 
 1. **Sets (`Type u`)**: `Discrete J` is Frobenius in `Type u` iff `Nonempty (Unique J)`;
    `SingleObj G` is Frobenius in `Type u` iff `Subsingleton G`; a small category `I` is Frobenius

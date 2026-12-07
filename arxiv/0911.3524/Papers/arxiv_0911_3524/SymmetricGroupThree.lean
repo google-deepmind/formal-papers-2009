@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -24,7 +24,7 @@ import Mathlib.Tactic.FinCases
 
 Formalizes the concrete worked example of the symmetric cellular algebra
 `Z3S3 := MonoidAlgebra (ZMod 3) (Equiv.Perm (Fin 3))` at the end of Section 4 of Yanbo Li,
-*Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`, `main.tex:662-702`), under standard
+*Radicals of symmetric cellular algebras* (`arXiv:0911.3524v3`, `main.tex:662-702`), under standard
 Lean axioms.
 
 ## Mathematical summary
@@ -50,7 +50,7 @@ Lean axioms.
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, lines 662–702):
+* `main.tex` (`arXiv:0911.3524v3`, lines 662–702):
   * Basis `{1, s1, s2, s1*s2, s2*s1, s1*s2*s1}` (`main.tex:664-665`): `z3s3Perm`, `z3s3PermBasis`.
   * Cellular basis (`main.tex:666-676`): `z3s3StrictCellularBasis`, `z3s3CellBasis`.
   * Dual basis (`main.tex:676-686`): `z3s3Trace_isSymmetricPerfTrace`, `dualCellElem_z3s3_*`.

@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Liu Weihua, Wu Junde, "On supremum of
-   bounded quantum observable", arXiv:0904.3954 (v1), https://arxiv.org/abs/0904.3954, DOI:
+   bounded quantum observable", arXiv:0904.3954 (v2), https://arxiv.org/abs/0904.3954, DOI:
    https://doi.org/10.1063/1.3204082. Original paper copyright (c) 2009 the author(s), licensed
    under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties
    (see https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -49,7 +49,7 @@ disjoint Borel sets `Δ₁, Δ₂` avoiding `0` when `A, B ≼ F`).
 ## Source correspondence
 
 Corresponds to Sections 1–2 of Liu Weihua and Wu Junde, "On supremum of bounded quantum
-observable", `arXiv:0904.3954v1` (`main.tex`, lines 68–70 and
+observable", `arXiv:0904.3954v2` (`main.tex`, lines 68–70 and
 103–157):
 - Gudder's spectral characterization of `≼` (lines 68–70):
   `logicLE_iff_forall_realSpectralPVM_proj_le`.

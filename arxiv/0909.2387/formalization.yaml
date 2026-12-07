@@ -23,6 +23,7 @@ sources:
     url: "https://arxiv.org/abs/0909.2387"
     source_category: "arxiv"
     arxiv: "0909.2387"
+    arxiv_version: "v1"
     submitted_date: "2009-09-12"
     doi: "10.1112/jlms/jdp029"
 

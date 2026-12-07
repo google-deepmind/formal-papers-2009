@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Ivan Yu. Mogilnykh, "On weak isometries of
-   Preparata codes", arXiv:0902.2316 (v1), https://arxiv.org/abs/0902.2316. Original paper
+   Preparata codes", arXiv:0902.2316 (v3), https://arxiv.org/abs/0902.2316. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
    https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -15,7 +15,7 @@ public import Papers.arxiv_0902_2316.PuncturedShells
 # Section 2 (Part II): Theorem 1 and Corollary 2 for Punctured Preparata Codes
 
 This module formalizes the second part of Section 2 of Ivan Yu. Mogilnykh, *"On weak isometries of
-Preparata codes"* (`arXiv:0902.2316v1`):
+Preparata codes"* (`arXiv:0902.2316v3`):
 
 1. **Constant-weight code double-counting bounds**: $A(10, 6, 5) \le 8$ and $A(11, 6, 6) \le 14$
    (`card_le_eight_of_weight_five_in_ten`, `card_le_fourteen_of_weight_six_in_eleven`).

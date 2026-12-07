@@ -1,5 +1,7 @@
 # Parallel Repetition: Simplifications and the No-Signaling Case
 
+> This formalization is of the published version of the paper (DOI `10.4086/toc.2009.v005a008`) — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Thomas Holenstein's *Parallel Repetition: Simplifications and the
 No-Signaling Case* (Theory of Computing, 2009), establishing the Parallel Repetition Theorem for
 two-prover one-round games, the rate improvement via exact fractional product covers, the

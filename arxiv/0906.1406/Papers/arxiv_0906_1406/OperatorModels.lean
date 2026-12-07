@@ -3,7 +3,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Shifang Zhang and Junde Wu,
    "The Drazin inverse of the linear combinations of two idempotents in the Banach algebra",
-   arXiv:0906.1406 (v1), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
+   arXiv:0906.1406 (v3), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
    author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided
    without warranties (see Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -18,7 +18,7 @@ public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 This module constructs genuine bounded linear operator models on complex Hilbert spaces for the
 examples and algebraic regimes studied in Shifang Zhang and Junde Wu, *The Drazin inverse of the
-linear combinations of two idempotents in the Banach algebra* (`arXiv:0906.1406v1`).
+linear combinations of two idempotents in the Banach algebra* (`arXiv:0906.1406v3`).
 
 First, we build an API `ContinuousLinearMap.prodLpBlock` for bounded $2 \times 2$ block operators
 $\begin{pmatrix} A & B \\ C & D \end{pmatrix}$ acting on the $L^2$ direct sum `WithLp 2 (E × F)`
@@ -67,12 +67,12 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Source correspondence
 
-* Example 2.7 (`arXiv:0906.1406v1`, `main.tex` lines 373–395): `ContinuousLinearMap.upperLeftBlock`,
+* Example 2.7 (`arXiv:0906.1406v3`, `main.tex` lines 373–395): `ContinuousLinearMap.upperLeftBlock`,
   `ContinuousLinearMap.lowerLeftBlock`, `ContinuousLinearMap.fstBlockProj`,
   `ContinuousLinearMap.zeroCornerBlock`, `ContinuousLinearMap.nilpotentCornerBlock`,
   `ContinuousLinearMap.fstBlockProj_add_qpq_sub_pq_add_qp`,
   `ContinuousLinearMap.fstBlockProj_add_qpq_ne_pq_add_qp`.
-* Example 2.8 (`arXiv:0906.1406v1`, `main.tex` lines 397–410): `Matrix.fin5DiagTwoIdempotent`,
+* Example 2.8 (`arXiv:0906.1406v3`, `main.tex` lines 397–410): `Matrix.fin5DiagTwoIdempotent`,
   `Matrix.fin5SubabsorberIdempotent`, `ContinuousLinearMap.fin5DiagTwoOp`,
   `ContinuousLinearMap.fin5SubabsorberOp`,
   `ContinuousLinearMap.fin5SubabsorberOp_mul_fin5DiagTwoOp_mul_fin5SubabsorberOp_sub`,
@@ -85,7 +85,7 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Formalization notes
 
-* **Example 2.7 (`arXiv:0906.1406v1`, `main.tex` lines 382–387)**: On line 382, the block operator
+* **Example 2.7 (`arXiv:0906.1406v3`, `main.tex` lines 382–387)**: On line 382, the block operator
   on $H_2 \oplus H_2$ is written as $Q = \begin{pmatrix} I & A \\ B & 0 \end{pmatrix}$ with zero
   $(2, 2)$ entry, where $A = \begin{pmatrix} S & 0 \\ 0 & 0 \end{pmatrix}$,
   $B = \begin{pmatrix} 0 & 0 \\ T & 0 \end{pmatrix}$, and $TS \neq 0$, and line 387 states

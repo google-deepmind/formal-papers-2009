@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yurii Savchuk and Konrad Schmüdgen,
-   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v1),
+   "A noncommutative version of the Fejér-Riesz theorem", arXiv:0908.3805 (v2),
    https://arxiv.org/abs/0908.3805 (published in Proc. Amer. Math. Soc. 138 (2010), no. 4,
    1243–1248). Original paper copyright (c) 2009 the authors, licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see Sections 5–6
@@ -58,12 +58,12 @@ basis of $\ell^2(\mathbb{N}_0)$.
 
 ## Source correspondence
 
-- `arXiv:0908.3805v1`, Section 1 (Eq. (1), Theorem 1):
+- `arXiv:0908.3805v2`, Section 1 (Eq. (1), Theorem 1):
   `Papers.«arxiv-0908.3805».IsometryStarRel`, `Papers.«arxiv-0908.3805».IsometryStarAlgebra`,
   `Papers.«arxiv-0908.3805».isometryGen`, `Papers.«arxiv-0908.3805».isometryStarAlgebraLiftEquiv`,
   `Papers.«arxiv-0908.3805».l2NatBasis`, `Papers.«arxiv-0908.3805».unilateralShiftRep`,
   `Papers.«arxiv-0908.3805».IsLowerTriangularSeqOp`.
-- `arXiv:0908.3805v1`, Section 2 (Lemma 1 and faithfulness of $\pi_0$):
+- `arXiv:0908.3805v2`, Section 2 (Lemma 1 and faithfulness of $\pi_0$):
   `Papers.«arxiv-0908.3805».span_isometryGen_pow_mul_star_pow`,
   `Papers.«arxiv-0908.3805».exists_finsupp_eq_sum_isometryGen_pow`,
   `Papers.«arxiv-0908.3805».unilateralShiftRep_matrixUnit`,

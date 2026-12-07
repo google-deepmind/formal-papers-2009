@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -21,7 +21,7 @@ import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 # Semisimplicity Criteria and Orthogonal Cellular Bases
 
 Formalizes Section 5 (`main.tex:705-839`) of Yanbo Li, *Radicals of symmetric cellular algebras*
-(`arXiv:0911.3524v1`), proved under standard Lean axioms on canonical `Mathlib`, `TauCeti`, and
+(`arXiv:0911.3524v3`), proved under standard Lean axioms on canonical `Mathlib`, `TauCeti`, and
 `PaperLib` carriers (`Algebra.WeakCellularBasis`, `TauCeti.CellularBasis`,
 `LinearMap.IsSymmetricPerfTrace`, `IsSemisimpleRing`, `TensorProduct`, `FractionRing`).
 
@@ -50,7 +50,7 @@ Formalizes Section 5 (`main.tex:705-839`) of Yanbo Li, *Radicals of symmetric ce
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 5, lines 705–839):
+* `main.tex` (`arXiv:0911.3524v3`, Section 5, lines 705–839):
   * Corollary 5.1 (`main.tex:711-770`): `cellScalar_ne_zero_of_isSemisimpleRing`,
     `isSemisimpleRing_of_forall_cellScalar_ne_zero`, `semisimpleLeftDualBasis`, and
     `symmetric_cellular_semisimple_tfae`

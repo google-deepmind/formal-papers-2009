@@ -1,5 +1,7 @@
 # Modified Basis Pursuit Denoising (MODIFIED-BPDN) for Noisy Compressive Sensing with Partially Known Support
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 - **Authors**: Wei Lu, Namrata Vaswani
 - **Version**: `arXiv:0910.1623v1` (8 Oct 2009)
 - **Umbrella Module**: `Papers/arxiv_0910_1623.lean` (`namespace Papers.arxiv_0910_1623`)

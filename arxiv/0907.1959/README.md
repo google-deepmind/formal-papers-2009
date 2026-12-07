@@ -1,5 +1,7 @@
 # The Triangle and the Open Triangle (`arXiv:0907.1959v1`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Formalization in Lean 4 of Gady Kozma's paper *"The triangle and the open triangle"* (`arXiv:0907.1959v1`), proving that for homogeneous Bernoulli bond percolation on any countable connected vertex-transitive graph, the triangle condition implies the open triangle condition.
 
 ## Scope

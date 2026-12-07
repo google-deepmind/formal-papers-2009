@@ -1,24 +1,26 @@
-# Poisson Structures Compatible with the Cluster Algebra Structure in Grassmannians (`arXiv:0909.0361v1`)
+# Poisson Structures Compatible with the Cluster Algebra Structure in Grassmannians (`arXiv:0909.0361v2`)
+
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 Lean 4 formalization of:
 
 > Michael Gekhtman, Michael Shapiro, Alexander Stolin, and Alek Vainshtein,
 > *Poisson structures compatible with the cluster algebra structure in Grassmannians*,
-> `arXiv:0909.0361` (`arXiv:0909.0361v1`), *Lett. Math. Phys.* **100** (2012), 139–150 (`poisongrass2.tex`).
+> `arXiv:0909.0361` (`arXiv:0909.0361v2`), *Lett. Math. Phys.* **100** (2012), 139–150 (`poisongrass2.tex`).
 
 ## Source & Attribution
 
 - **Title**: *Poisson structures compatible with the cluster algebra structure in Grassmannians*
 - **Author(s)**: Michael Gekhtman, Michael Shapiro, Alexander Stolin, Alek Vainshtein
 - **Copyright**: Copyright © 2009 Michael Gekhtman, Michael Shapiro, Alexander Stolin, Alek Vainshtein (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0909.0361 (`arXiv:0909.0361`, `arXiv:0909.0361v1`); DOI: https://doi.org/10.1007/s11005-012-0547-8; Lett. Math. Phys., (2012) 100, 139--150
+- **Source**: https://arxiv.org/abs/0909.0361 (`arXiv:0909.0361`, `arXiv:0909.0361v2`); DOI: https://doi.org/10.1007/s11005-012-0547-8; Lett. Math. Phys., (2012) 100, 139--150
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and [Formalization Notes](#formalization-notes) are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
-All definitions, intermediate lemmas, propositions, and theorems in `poisongrass2.tex` (Sections 1–4, based on `arXiv:0909.0361v1`) are formalized in `namespace Papers.arxiv_0909_0361` and verified strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no additional axioms.
+All definitions, intermediate lemmas, propositions, and theorems in `poisongrass2.tex` (Sections 1–4, based on `arXiv:0909.0361v2`) are formalized in `namespace Papers.arxiv_0909_0361` and verified strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no additional axioms.
 
 The formalization is stated over canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers (`TauCeti.ExchangeMatrix`, `TauCeti.SpecialLinear.coordinateHopfAlgebra`, `LieAlgebra.SpecialLinear.sl`, `Grassmannian`, `Matrix.pluckerMinor`, `LinearMap.IsPoissonBracket`, `LinearMap.IsPoissonHopfAlgebra`, `MvPolynomial.polyBiderivation`, and localization/quotient/product Poisson structures) and works uniformly over any characteristic-zero field `K` (`Type u`, `[Field K]`, `[CharZero K]`), with algebraic coordinate constructions developed over arbitrary commutative rings where applicable.
 
@@ -78,13 +80,13 @@ lake exe axioms --module 'Papers.arxiv_0909_0361'
 
 ## Formalization Notes
 
-These notes record four mathematical discrepancies identified during formalization of the compiled source (`poisongrass2.tex`, `arXiv:0909.0361v1`) under the paper's standing assumptions, together with compiling Lean counterexamples on canonical carriers and the sharp repaired statements proved in `Papers.arxiv_0909_0361`.
+These notes record four mathematical discrepancies identified during formalization of the compiled source (`poisongrass2.tex`, `arXiv:0909.0361v2`) under the paper's standing assumptions, together with compiling Lean counterexamples on canonical carriers and the sharp repaired statements proved in `Papers.arxiv_0909_0361`.
 
 ---
 
 ### 1. Ground-Field vs. Integer Entries in Log-Canonical Compatibility
 
-- **Compiled source location**: `arXiv:0909.0361v1`, Section 2 (`poisongrass2.tex`, line 349).
+- **Compiled source location**: `arXiv:0909.0361v2`, Section 2 (`poisongrass2.tex`, line 349).
 - **Printed claim**: Defines a Poisson bracket on the ambient rational function field $\mathfrak{F}$ to be compatible with the cluster algebra $\mathcal{A}$ if $\{x_i, x_j\} = \omega_{ij} x_i x_j$ where $\omega_{ij} \in \mathbb{Z}$ for all extended clusters $\widetilde{\mathbf{x}}$.
 - **Discrepancy**: Theorem 2.1 (line 380: proportionality by a scalar), Proposition 2.2 (lines 401–412: arbitrary skew-symmetric matrices $V$ and scalar multiples), and Section 4 (Eq. (4.1), line 631: $\pm \tfrac{1}{2}$ entries on $G_k(n)$) require $\omega_{ij}$ to belong to the ground field $K$ (consistent with `[GSV1, Def. 1.2]`), rather than $\mathbb{Z}$.
 - **Counterexample (`ClusterLogCanonical.lean`)**: `Papers.arxiv_0909_0361.exists_halfInt_isClusterCompatible_notMem_intCast` exhibits a mutating rank-1 seed over $\mathbb{Q}$ (`n = 1` mutable, `m = 1` frozen, `b_{01} = 1`) and a cluster-compatible Poisson bracket `B` whose initial coefficient matrix has $\omega_{01} = \tfrac{1}{2} \notin \mathbb{Z}$.
@@ -94,7 +96,7 @@ These notes record four mathematical discrepancies identified during formalizati
 
 ### 2. Frozen $\tau$-Block Formula Under Toric Deformation (`U V U^T` vs. `U V U⁻¹`)
 
-- **Compiled source location**: `arXiv:0909.0361v1`, Section 2, Proof of Proposition 2.2 (`poisongrass2.tex`, line 436).
+- **Compiled source location**: `arXiv:0909.0361v2`, Section 2, Proof of Proposition 2.2 (`poisongrass2.tex`, line 436).
 - **Printed claim**: After expressing $\Omega_V^\tau = B_\varkappa (\Omega^{\widetilde{\mathbf{x}}} + C V C^T) B_\varkappa^T$ with $C = B_\varkappa^{-1}([n+m], [n+1, n+m]) U$, the frozen $\tau$-block is written as $Z = Z_0 + U V U^{-1}$.
 - **Discrepancy**: Congruence by $B_\varkappa$ multiplies on the right by $B_\varkappa^T$, giving $B_\varkappa C V C^T B_\varkappa^T = \binom{0}{U} V \binom{0}{U}^T$ and therefore $Z = Z_0 + U V U^T$. When $U$ is not orthogonal, $U V U^{-1}$ need not even be skew-symmetric or equal to $U V U^T$.
 - **Counterexample (`ToricCompatibility.lean`)**: `Papers.arxiv_0909_0361.exists_toricBlock_inv_ne_transpose` constructs $2 \times 2$ matrices $Z_0, U, V$ over $\mathbb{Q}$ with $Z_0^T = -Z_0$, $V^T = -V$, and $\det U \in \mathbb{Q}^\times$ such that $(U V U^{-1})^T \ne -(U V U^{-1})$ and $Z_0 + U V U^{-1} \ne Z_0 + U V U^T$.
@@ -104,7 +106,7 @@ These notes record four mathematical discrepancies identified during formalizati
 
 ### 3. Pure-Toric Compatible Brackets Excluded by the Unrestricted Scalar-Multiple Wording
 
-- **Compiled source location**: `arXiv:0909.0361v1`, Section 1, Theorem 1.1 (`poisongrass2.tex`, lines 244–245); Section 2, Proposition 2.2 (lines 411–412 and 440–442); Section 4.2, Theorem 4.3 (lines 783–786).
+- **Compiled source location**: `arXiv:0909.0361v2`, Section 1, Theorem 1.1 (`poisongrass2.tex`, lines 244–245); Section 2, Proposition 2.2 (lines 411–412 and 440–442); Section 4.2, Theorem 4.3 (lines 783–786).
 - **Printed claim**: Every Poisson bracket compatible with $\mathcal{A}$ (resp. $\mathcal{A}_{G_k^0(n)}$) is stated without side condition to be a scalar multiple of $\{\cdot, \cdot\}_V^\mathcal{A}$ (resp. Poisson homogeneous with respect to $R_S = R_0 + S\pi_0$).
 - **Discrepancy**: In Theorem 2.1, the proportionality constant $\lambda$ in $\Omega^\tau([n],[n+m]) = \lambda \widetilde{B}$ may vanish ($\lambda = 0$). Whenever there is at least one mutable variable ($n \ge 1$; for $G_k(n)$ this is $2 \le k \le n - 2$) and at least two frozen variables ($m \ge 2$; on $G_k(n)$, $n - 1 \ge 2$), choosing $\lambda = 0$ and a nonzero skew-symmetric frozen $\tau$-block $Z \ne 0$ gives a **nonzero** compatible pure-toric bracket with vanishing mutable $\tau$-block. Every nonzero scalar multiple $r \{\cdot, \cdot\}_V^\mathcal{A}$ (when $\Omega_0$ has mutable $\tau$-row $\lambda_0 \widetilde{B}$ with $\lambda_0 \ne 0$) or $r \{\cdot, \cdot\}_S^{Gr}$ has nonzero mutable $\tau$-block ($r \lambda_0 \widetilde{B} \ne 0$), while $r = 0$ gives the zero bracket. On $G_k(n)$, these omitted brackets correspond to $c = 0, S \ne 0$: they are Poisson homogeneous with respect to the degenerate $R$-matrix $S\pi_0$ rather than $R_S = R_0 + S\pi_0$. (In the boundary cases $k = 1$ or $k = n - 1$, where the mutable index set is empty, every compatible bracket already equals $\{\cdot, \cdot\}_S^{Gr}$ with $c = 1$.)
 - **Counterexamples (`ToricCompatibility.lean`, `MainTheorem.lean`)**:
@@ -118,7 +120,7 @@ These notes record four mathematical discrepancies identified during formalizati
 
 ### 4. Sign Convention Between Eq. (3.6) and Eq. (4.1)
 
-- **Compiled source location**: `arXiv:0909.0361v1`, Section 4.1, Eq. (4.1) (`poisongrass2.tex`, lines 630–633) compared against Section 3, Eq. (3.6) (lines 530–533) and Eq. (3.8) (lines 554–559).
+- **Compiled source location**: `arXiv:0909.0361v2`, Section 4.1, Eq. (4.1) (`poisongrass2.tex`, lines 630–633) compared against Section 3, Eq. (3.6) (lines 530–533) and Eq. (3.8) (lines 554–559).
 - **Printed claim**: Eq. (4.1) writes
   $$\{y_{ij}, y_{\alpha\beta}\}_0^{Gr} = \frac{\mathrm{sign}(\alpha - i) - \mathrm{sign}(\beta - j)}{2} y_{i\beta} y_{\alpha j},$$
   whereas Section 3 writes $\{x_{ij}, x_{i'j'}\}_{R_0} = \frac{1}{2}(\mathrm{sign}(i' - i) + \mathrm{sign}(j' - j)) x_{ij'} x_{i'j}$.

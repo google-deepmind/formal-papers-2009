@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "arxiv-0902.4012"
-  description: "Lean 4 formalization of \"When is the diagonal functor Frobenius?\" (arXiv:0902.4012v2)."
+  description: "Lean 4 formalization of \"When is the diagonal functor Frobenius?\" (arXiv:0902.4012v5)."
   authors:
     - "Google DeepMind"
   license: "Apache-2.0"
@@ -12,17 +12,17 @@ sources:
   - title: "When is the diagonal functor Frobenius?"
     authors:
       - "Alexandru Chirvasitu"
-    id: "https://arxiv.org/abs/0902.4012v2"
+    id: "https://arxiv.org/abs/0902.4012v5"
     type: "article"
     relationship: "formalizes"
     license: "CC-BY-3.0"
     license_url: "https://creativecommons.org/licenses/by/3.0/"
     author_endorsement: "not-contacted"
     year: 2009
-    url: "https://arxiv.org/abs/0902.4012v2"
+    url: "https://arxiv.org/abs/0902.4012v5"
     source_category: "arxiv"
     arxiv: "0902.4012"
-    arxiv_version: "v2"
+    arxiv_version: "v5"
     submitted_date: "2009-02-23"
     updated_date: "2009-06-04"
 

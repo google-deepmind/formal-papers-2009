@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Ivan Yu. Mogilnykh, "On weak isometries of
-   Preparata codes", arXiv:0902.2316 (v1), https://arxiv.org/abs/0902.2316. Original paper
+   Preparata codes", arXiv:0902.2316 (v3), https://arxiv.org/abs/0902.2316. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
    https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -15,7 +15,7 @@ public import Papers.arxiv_0902_2316.PreparataCode
 # Section 2 (Part I): Corollary 1, Weight Shells, and Lemmas 2–4 for Punctured Preparata Codes
 
 This module formalizes the first part of Section 2 of Ivan Yu. Mogilnykh, *"On weak isometries of
-Preparata codes"* (`arXiv:0902.2316v1`):
+Preparata codes"* (`arXiv:0902.2316v3`):
 
 1. **Corollary 1** (`corollary1_existsUnique_zero_coord`): for any reduced punctured Preparata code
    `P^n` and any two distinct coordinates `r ≠ s`, there exists a unique coordinate `t` where all

@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Liu Weihua, Wu Junde, "On supremum of
-   bounded quantum observable", arXiv:0904.3954 (v1), https://arxiv.org/abs/0904.3954, DOI:
+   bounded quantum observable", arXiv:0904.3954 (v2), https://arxiv.org/abs/0904.3954, DOI:
    https://doi.org/10.1063/1.3204082. Original paper copyright (c) 2009 the author(s), licensed
    under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties
    (see https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -17,7 +17,7 @@ public import Papers.arxiv_0904_3954.SupremumSpectralMeasure
 # Existence and Spectral Representation of the Logic Supremum (Theorems 3.1 and 3.2)
 
 This module formalizes the main theorems of Section 3 of Liu Weihua and Wu Junde, "On supremum of
-bounded quantum observable" (`arXiv:0904.3954v1`):
+bounded quantum observable" (`arXiv:0904.3954v2`):
 - **Theorem 3.1**: If `A, B ∈ S(H)` satisfy `P^A(Δ₁) * P^B(Δ₂) = 0` for all disjoint Borel sets
   `Δ₁, Δ₂ ⊆ ℝ` avoiding `0`, then the supremum `A ∨ B` exists with respect to Gudder's logic
   order `≼` and is realized by `K = ∫_{-M}^M λ dE_λ` (`supObservable A B h`).

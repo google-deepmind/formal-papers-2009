@@ -1,20 +1,22 @@
-# A Noncommutative Version of the Fejér–Riesz Theorem (`arXiv:0908.3805v1`)
+# A Noncommutative Version of the Fejér–Riesz Theorem (`arXiv:0908.3805v2`)
 
-Lean 4 formalization of Yurii Savchuk and Konrad Schmüdgen, *"A noncommutative version of the Fejér-Riesz theorem"*, `arXiv:0908.3805v1` (*Proceedings of the American Mathematical Society* **138** (2010), no. 4, 1243–1248).
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
+Lean 4 formalization of Yurii Savchuk and Konrad Schmüdgen, *"A noncommutative version of the Fejér-Riesz theorem"*, `arXiv:0908.3805v2` (*Proceedings of the American Mathematical Society* **138** (2010), no. 4, 1243–1248).
 
 ## Source & Attribution
 
 - **Title**: *A noncommutative version of the Fejér-Riesz theorem*
 - **Authors**: Yurii Savchuk and Konrad Schmüdgen
 - **Copyright**: Copyright © 2009 Yurii Savchuk and Konrad Schmüdgen (retained under the Creative Commons Attribution 3.0 Unported License).
-- **Source**: https://arxiv.org/abs/0908.3805 (`arXiv:0908.3805v1`, submitted August 26, 2009); published in *Proc. Amer. Math. Soc.* **138** (2010), no. 4, 1243–1248.
+- **Source**: https://arxiv.org/abs/0908.3805 (`arXiv:0908.3805v2`, submitted August 26, 2009); published in *Proc. Amer. Math. Soc.* **138** (2010), no. 4, 1243–1248.
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (`CC BY 3.0`), https://creativecommons.org/licenses/by/3.0/ (full legal code: https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Disclaimer of Warranties**: The original work is provided "as is", without warranties or conditions of any kind, as set forth in Sections 5 and 6 of the CC BY 3.0 legal code (https://creativecommons.org/licenses/by/3.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-0908.3805.lean` and `Papers/arxiv-0908.3805/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:0908.3805v1`, translating its definitions, lemmas, main theorem, and concluding remarks into machine-checked Lean 4 statements and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-0908.3805.lean` and `Papers/arxiv-0908.3805/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:0908.3805v2`, translating its definitions, lemmas, main theorem, and concluding remarks into machine-checked Lean 4 statements and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
-All definitions, lemmas, theorems, examples, and operator-valued generalizations in Sections 1–3 of `arXiv:0908.3805v1` are formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no custom axioms, open-conjecture assumptions, or imported megatheorems:
+All definitions, lemmas, theorems, examples, and operator-valued generalizations in Sections 1–3 of `arXiv:0908.3805v2` are formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no custom axioms, open-conjecture assumptions, or imported megatheorems:
 
 1. **Classical outer Fejér–Riesz theorem and Laurent representations (Section 1)**:
    the unit-circle Laurent polynomial $*$-algebra $\mathcal{P} = \mathbb{C}[z, z^{-1}]$, its faithful bilateral-shift $*$-representation $\pi$ on $\ell^2(\mathbb{Z})$, equivalence of unit-circle nonnegativity with operator positivity of $\pi(p)$ and $T_p$, and Szegő's existence and uniqueness theorem for the outer analytic factor $q(z) = \sum_{k=0}^d b_k z^k$ satisfying $p = \overline{q} q$, $q(z) \ne 0$ for $|z| < 1$, and $q(0) > 0$.
@@ -27,7 +29,7 @@ All definitions, lemmas, theorems, examples, and operator-valued generalizations
 
 ## Section-to-Module Mapping
 
-| Source section (`arXiv:0908.3805v1`) | Module(s) | Key Lean declarations |
+| Source section (`arXiv:0908.3805v2`) | Module(s) | Key Lean declarations |
 |:--- |:--- |:--- |
 | §1 Classical Fejér–Riesz & bilateral shift | `PaperLib.Analysis.FejerRiesz.LaurentToeplitz`, `PaperLib.Analysis.FejerRiesz.Scalar` | `LaurentPolynomial.scalarLaurentSeqRep`, `LaurentPolynomial.scalarLaurentSeqRep_injective`, `LaurentPolynomial.scalar_fejerRiesz_tfae`, `LaurentPolynomial.existsUnique_outer_fejerRiesz` |
 | §1 Universal algebra $\mathcal{A}$, unilateral shift $S$, representation $\pi_0$ | `Papers.arxiv_0908_3805.IsometryAlgebra` | `Papers.arxiv_0908_3805.IsometryStarAlgebra`, `Papers.arxiv_0908_3805.isometryGen`, `Papers.arxiv_0908_3805.isometryStarAlgebraLiftEquiv`, `Papers.arxiv_0908_3805.unilateralShiftRep`, `Papers.arxiv_0908_3805.unilateralShiftRep_injective` |

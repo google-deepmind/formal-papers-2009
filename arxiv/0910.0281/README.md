@@ -1,5 +1,7 @@
 # Hypergraphic LP Relaxations for Steiner Trees (`arXiv:0910.0281`)
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of Deeparnab Chakrabarty, Jochen Koenemann, and David Pritchard, *"Hypergraphic LP Relaxations for Steiner Trees"* (`arXiv:0910.0281`), proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero custom axioms and zero megatheorems. All results in the paper — partition uncrossing and basic-solution sparsity (Section 2), equivalence of the hypergraphic LP relaxations `(P)`, `(P')`, `(S)`, `(D)` and equivalence with the bidirected cut relaxation `(B)` on quasibipartite instances (Section 3 & Appendix A), the $73/60$ integrality gap bound on uniformly quasibipartite instances (Section 4.1), the gainless MST theorem (Appendix B), and the $2\sqrt{2} - 1$ and $\sqrt{3}$ integrality gap bounds on general metric graphs (Section 4.2) — are proved in full under `namespace Papers.arxiv_0910_0281` and re-exported by [`Papers/arxiv-0910.0281.lean`](Papers/arxiv_0910_0281/). See `## Formalization Notes` below for a minor omitted nonnegativity hypothesis in the quoted hypergraph orientation theorem (`theorem:aloo`, `main.tex:2428-2436`) together with a compiling counterexample and sharp repair.
 
 ## Source & Attribution
@@ -7,7 +9,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of Deeparnab Chakrabarty
 - **Title**: *Hypergraphic LP Relaxations for Steiner Trees*
 - **Author(s)**: Deeparnab Chakrabarty, Jochen Koenemann, David Pritchard
 - **Copyright**: Copyright © 2009 Deeparnab Chakrabarty, Jochen Koenemann, David Pritchard (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0910.0281 (`arXiv:0910.0281`); arXiv:0910.0281
+- **Source**: https://arxiv.org/abs/0910.0281 (`arXiv:0910.0281v2`); arXiv:0910.0281
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.

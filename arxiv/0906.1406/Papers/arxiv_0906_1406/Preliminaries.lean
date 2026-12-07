@@ -3,7 +3,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Shifang Zhang and Junde Wu,
    "The Drazin inverse of the linear combinations of two idempotents in the Banach algebra",
-   arXiv:0906.1406 (v1), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
+   arXiv:0906.1406 (v3), https://arxiv.org/abs/0906.1406. Original paper copyright (c) 2009 the
    author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided
    without warranties (see Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -15,10 +15,10 @@ import Mathlib.Tactic.Abel
 import Mathlib.Tactic.NoncommRing
 
 /-!
-# Algebraic Preliminaries and Idempotent Difference Identities (`arXiv:0906.1406v1`)
+# Algebraic Preliminaries and Idempotent Difference Identities (`arXiv:0906.1406v3`)
 
 This module formalizes the introductory algebraic properties, Drazin-index criteria, and universal
-two-idempotent difference identities from `arXiv:0906.1406v1` (Shifang Zhang and Junde Wu,
+two-idempotent difference identities from `arXiv:0906.1406v3` (Shifang Zhang and Junde Wu,
 *The Drazin inverse of the linear combinations of two idempotents in the Banach algebra*):
 
 1. **Similarity invariance of idempotents and Drazin inverses**: conjugation by a unit
@@ -35,7 +35,7 @@ two-idempotent difference identities from `arXiv:0906.1406v1` (Shifang Zhang and
    $(P - Q)^2$ and $(P - Q)^3$ for idempotents $P, Q$ in any unital ring $A$, together with the
    equivalence $(P - Q)^d = P - Q \iff P Q P = Q P Q$.
 
-Because the Drazin inverse in `arXiv:0906.1406v1` is defined purely algebraically via commuting
+Because the Drazin inverse in `arXiv:0906.1406v3` is defined purely algebraically via commuting
 outer-inverse power absorption, all results in this module hold under standard Lean axioms at
 their natural algebraic generality (`Monoid`, `MonoidWithZero`, `Ring`, and `Algebra` over a
 `Field`), which specializes directly to any unital Banach algebra via Mathlib typeclass inheritance.
@@ -79,7 +79,7 @@ All declarations in this module live in `namespace Papers.arxiv_0906_1406`.
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0906.1406v1`):
+* `main.tex` (`arXiv:0906.1406v3`):
   - Section 1, lines 48–52 (similarity invariance of idempotents):
     `IsIdempotentElem.units_inv_mul_mul`, `IsIdempotentElem.units_mul_mul_inv`,
     `IsIdempotentElem.isUnit_inv_mul_mul`, `IsIdempotentElem.isUnit_mul_mul_inv`.

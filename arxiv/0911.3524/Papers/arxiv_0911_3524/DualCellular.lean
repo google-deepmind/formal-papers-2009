@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -15,7 +15,7 @@ public import Papers.arxiv_0911_3524.Defs
 # Dual Cellular Identities, Gram Matrices, and Cell Scalars
 
 Formalizes the ring-general results of Section 3 of Yanbo Li, *Radicals of
-symmetric cellular algebras* (`arXiv:0911.3524v1`) up to Corollary 3.7, proved under
+symmetric cellular algebras* (`arXiv:0911.3524v3`) up to Corollary 3.7, proved under
 standard Lean axioms on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers
 (`Algebra.WeakCellularBasis`, `LinearMap.IsSymmetricPerfTrace`, `Matrix`).
 
@@ -60,7 +60,7 @@ standard Lean axioms on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 3, lines 282–462):
+* `main.tex` (`arXiv:0911.3524v3`, Section 3, lines 282–462):
   * Lemma 3.1 (`main.tex:297-330`)
   * Lemma 3.2 Step 2 (`main.tex:332-364`) and Remark 3.3 (`main.tex:366-368`)
   * Dual Gram matrix (`main.tex:370-374`) and Lemma 3.4 (`main.tex:376-410`)

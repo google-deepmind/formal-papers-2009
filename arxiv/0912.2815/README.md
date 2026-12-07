@@ -1,5 +1,7 @@
 # Relaxed Spanners for Directed Disk Graphs (`arXiv:0912.2815`)
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of David Peleg and Liam Roditty, *Relaxed spanners for directed disk graphs*
 (`arXiv:0912.2815`), verified under standard Lean axioms (`propext`, `Classical.choice`,
 `Quot.sound`) with zero `sorry`s.
@@ -9,7 +11,7 @@ Lean 4 formalization of David Peleg and Liam Roditty, *Relaxed spanners for dire
 - **Title**: *Relaxed spanners for directed disk graphs*
 - **Author(s)**: David Peleg, Liam Roditty
 - **Copyright**: Copyright © 2009 David Peleg, Liam Roditty (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0912.2815 (`arXiv:0912.2815`)
+- **Source**: https://arxiv.org/abs/0912.2815 (`arXiv:0912.2815v2`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.

@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Yanbo Li, "Radicals of symmetric cellular
-   algebras", arXiv:0911.3524v1, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
+   algebras", arXiv:0911.3524v3, https://arxiv.org/abs/0911.3524. Original paper copyright (c)
    2009 the author(s), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/),
    provided without warranties (see https://creativecommons.org/licenses/by/3.0/legalcode).
    Modifications: mathematical statements and proofs translated and formalized in Lean 4; no
@@ -20,7 +20,7 @@ import Mathlib.RingTheory.Nilpotent.Basic
 # Cell Product Ideals, Index Sets, and Nilpotency of `I^Λ`
 
 Formalizes the cell-product ideal constructions and index-set partitions of Section 4
-of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v1`),
+of Yanbo Li, *Radicals of symmetric cellular algebras* (`arXiv:0911.3524v3`),
 together with the ring-general square-zero nilpotency of `I^λ` and `I^Λ`, inclusion in the
 Jacobson radical `Ring.jacobson A`, and non-vanishing of `I^λ` for nonempty cells, proved under
 standard Lean axioms on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers
@@ -58,7 +58,7 @@ standard Lean axioms on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers
 
 ## Source correspondence
 
-* `main.tex` (`arXiv:0911.3524v1`, Section 4):
+* `main.tex` (`arXiv:0911.3524v3`, Section 4):
   * Lemma 4.1 (`main.tex:480-499`)
   * Definitions of `I^Λ`, `I_D^λ`, `I_D^Λ`, `I`, and `Λ_1..Λ_4` (`main.tex:501-512`)
   * Proof of `(I^Λ)^2 = 0` in Theorem 4.2(1) (`main.tex:536-563`)

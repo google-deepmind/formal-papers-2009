@@ -2,7 +2,7 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Liu Weihua, Wu Junde, "On supremum of
-   bounded quantum observable", arXiv:0904.3954 (v1), https://arxiv.org/abs/0904.3954, DOI:
+   bounded quantum observable", arXiv:0904.3954 (v2), https://arxiv.org/abs/0904.3954, DOI:
    https://doi.org/10.1063/1.3204082. Original paper copyright (c) 2009 the author(s), licensed
    under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties
    (see https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -20,7 +20,7 @@ import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral
 # Spectral Measure of the Logic Supremum (Lemma 2.3)
 
 This module formalizes Lemma 2.3 and the spectral representation step of Theorem 3.1 from
-Liu Weihua and Wu Junde, "On supremum of bounded quantum observable" (`arXiv:0904.3954v1`).
+Liu Weihua and Wu Junde, "On supremum of bounded quantum observable" (`arXiv:0904.3954v2`).
 Given bounded self-adjoint observables `A, B ∈ S(H)` whose nonzero spectral projections are
 mutually orthogonal (`P^A(Δ₁) * P^B(Δ₂) = 0` whenever `Δ₁ ∩ Δ₂ = ∅` and `0 ∉ Δ₁, Δ₂`),
 it constructs the piecewise projection map `supProj A B`, proves finite and strong countable

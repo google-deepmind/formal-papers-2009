@@ -1,5 +1,7 @@
 # Modulation Codes for Flash Memory Based on Load-Balancing Theory
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 - **Authors**: Fan Zhang, Henry D. Pfister
 - **Source**: `arXiv:0910.2005v1` (https://arxiv.org/abs/0910.2005)
 - **Namespace**: `Papers.arxiv_0910_2005`

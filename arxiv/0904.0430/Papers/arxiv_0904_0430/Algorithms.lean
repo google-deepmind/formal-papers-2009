@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -20,7 +20,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 # SNGCA Algorithms, Convex-Projection SOCP, MVEE Update, and Normality Tests
 
 This module formalizes the algorithmic components of Sparse Non-Gaussian Component Analysis (SNGCA)
-(`arXiv:0904.0430v1`) under standard Lean axioms: componentwise empirical pre-normalization, the
+(`arXiv:0904.0430v2`) under standard Lean axioms: componentwise empirical pre-normalization, the
 second-order cone programming (SOCP) reformulation of the `ℓ₁`-constrained convex projection
 problem using `ProperCone.secondOrderCone` and Mathlib's `PosPart.posPart` (`c⁺`) /
 `NegPart.negPart` (`c⁻`), Nesterov's rank-one update for the minimum-volume enclosing ellipsoid
@@ -57,17 +57,17 @@ adaptation scheme.
 
 ## Source correspondence
 
-* `arXiv:0904.0430v1`, §3.1 & Appendix C, Algorithm 5: `componentwiseNormalize`,
+* `arXiv:0904.0430v2`, §3.1 & Appendix C, Algorithm 5: `componentwiseNormalize`,
   `sum_componentwiseNormalize_sub_sampleMeanVec`, `componentwiseNormalize_second_moment_eq_one`.
-* `arXiv:0904.0430v1`, §3.2 & Appendix C, Algorithms 1 & 5 (Eq. (2.8)): `IsSOCPFeasible`,
+* `arXiv:0904.0430v2`, §3.2 & Appendix C, Algorithms 1 & 5 (Eq. (2.8)): `IsSOCPFeasible`,
   `half_norm_le_iff_mem_secondOrderCone`, `isSOCPFeasible_posPart_negPart`, `exists_socp_minimizer`.
-* `arXiv:0904.0430v1`, §3.3 & Appendix C, Algorithm 2: `mveeMaxQuad`, `mveeStepMatrix`,
+* `arXiv:0904.0430v2`, §3.3 & Appendix C, Algorithm 2: `mveeMaxQuad`, `mveeStepMatrix`,
   `mveeStepDelta`, `posDef_mveeStepMatrix`, `not_posDef_mveeStepMatrix_of_alg2_step`.
-* `arXiv:0904.0430v1`, §3.4, Appendix A, & Appendix C, Algorithm 3: `projectedSample`,
+* `arXiv:0904.0430v2`, §3.4, Appendix A, & Appendix C, Algorithm 3: `projectedSample`,
   `dimensionReductionSubspace`, `empiricalKurtosis`, `dagostinoPearsonStat`,
   `andersonDarlingStat`, `andersonDarlingNormalityStat`, `shapiroWilkWeights`, `shapiroWilkB`,
   `shapiroWilkRatio`, `shapiroWilkStat`.
-* `arXiv:0904.0430v1`, §3.5–3.6 & Appendix C, Algorithm 4: `subspaceCosSet`, `subspaceCosMax`,
+* `arXiv:0904.0430v2`, §3.5–3.6 & Appendix C, Algorithm 4: `subspaceCosSet`, `subspaceCosMax`,
   `meetsStoppingCriterion`, `adaptationCount`, `adaptedDirection`, `normalizeDirection`.
 
 ## Formalization notes

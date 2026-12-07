@@ -1,5 +1,7 @@
 # Fredholm Perturbation of Spectra of $2 \times 2$ Upper Triangular Matrix (`arXiv:0906.5056v1`)
 
+> This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of the perturbation characterizations for spectra of $2 \times 2$ upper triangular bounded operator matrices $M_C = \begin{pmatrix} A & C \\ 0 & B \end{pmatrix}$ over infinite-dimensional complex separable Hilbert spaces $H \oplus K$, across bounded ($B(K, H)$), invertible ($G(K, H)$), and Fredholm ($\Phi(K, H)$) off-diagonal perturbations $C$.
 
 ## Formalization Notes

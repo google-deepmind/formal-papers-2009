@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Ivan Yu. Mogilnykh, "On weak isometries of
-   Preparata codes", arXiv:0902.2316 (v1), https://arxiv.org/abs/0902.2316. Original paper
+   Preparata codes", arXiv:0902.2316 (v3), https://arxiv.org/abs/0902.2316. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
    https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -21,7 +21,7 @@ length `n = 2^m`, minimum distance `6`, and maximum cardinality `2^{n-2m}`) and 
 codes (`P^n` of length `n = 2^m - 1`, minimum distance `5`, and maximum cardinality
 `2^{n+1-2m}`), their translation and puncturing/extension properties, and **Lemma 1** and
 **Lemma 5** from Sections 1–3 of Ivan Yu. Mogilnykh, *"On weak isometries of Preparata codes"*
-(`arXiv:0902.2316v1`).
+(`arXiv:0902.2316v3`).
 
 ## Main definitions and results
 

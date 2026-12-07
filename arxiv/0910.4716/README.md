@@ -1,5 +1,7 @@
 # Bounds for the Relative $n$-th Nilpotency Degree in Compact Groups
 
+> This formalization is of v4 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Rashid Rezaei and Francesco G. Russo, *"Bounds for the relative n-th nilpotency degree in compact groups"* (`arXiv:0910.4716v4`, `main.tex`).
 
 ## Formalization Notes

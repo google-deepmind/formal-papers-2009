@@ -1,5 +1,7 @@
 # Maximum Entropy on Compact Groups (`arXiv:0901.0015`)
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Formalization in Lean 4 of Peter Harremoës, *"Maximum Entropy on Compact Groups"*, from the
 compiled LaTeX source `compgr6.tex` (staged
 2009-03-29 revision; *Entropy* 2009, 11(2), 222–237).
@@ -9,7 +11,7 @@ compiled LaTeX source `compgr6.tex` (staged
 - **Title**: *Maximum Entropy on Compact Groups*
 - **Author(s)**: Peter Harremoës
 - **Copyright**: Copyright © 2009 Peter Harremoës (retained under CC BY 3.0).
-- **Source**: https://arxiv.org/abs/0901.0015 (`arXiv:0901.0015`, staged 2009-03-29 revision); DOI: https://doi.org/10.3390/e11020222; Entropy 2009, 11(2), 222–237
+- **Source**: https://arxiv.org/abs/0901.0015 (`arXiv:0901.0015v2`, staged 2009-03-29 revision); DOI: https://doi.org/10.3390/e11020222; Entropy 2009, 11(2), 222–237
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/, legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Sections 5–6 of CC BY 3.0; see https://creativecommons.org/licenses/by/3.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.

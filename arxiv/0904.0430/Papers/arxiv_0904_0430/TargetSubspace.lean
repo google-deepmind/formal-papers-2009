@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -21,7 +21,7 @@ import Mathlib.Probability.Distributions.Gaussian.Fernique
 # Target Subspace, NGCA Density Model, and Population Estimation Identities
 
 This module formalizes the semi-parametric Non-Gaussian Component Analysis (NGCA) density model of
-`arXiv:0904.0430v1`, the orthogonal projection error criterion, multivariate integration by parts
+`arXiv:0904.0430v2`, the orthogonal projection error criterion, multivariate integration by parts
 for NGCA densities, population subspace approximation bounds, empirical convex-projection
 estimators, smooth test function families, and a concrete non-Gaussian density witness under
 standard Lean axioms.
@@ -53,16 +53,16 @@ standard Lean axioms.
 
 ## Source correspondence
 
-* `arXiv:0904.0430v1`, Section 2.1 (Eq. (2.1), signal-noise decomposition):
+* `arXiv:0904.0430v2`, Section 2.1 (Eq. (2.1), signal-noise decomposition):
   `ngcaDensity`, `targetSubspace`, `IsNGCADensity`, `ngcaMeasure`,
   `eq_starProjection_add_orthogonal`.
-* `arXiv:0904.0430v1`, Section 2.2 (Eq. (2.10)): `orthoProjMatrix`, `subspaceError`,
+* `arXiv:0904.0430v2`, Section 2.2 (Eq. (2.10)): `orthoProjMatrix`, `subspaceError`,
   `subspaceError_eq_trace_sq`.
-* `arXiv:0904.0430v1`, Section 2.2, Theorem 1 and Eqs. (2.2)–(2.3): `populationBeta`,
+* `arXiv:0904.0430v2`, Section 2.2, Theorem 1 and Eqs. (2.2)–(2.3): `populationBeta`,
   `populationGamma`, `exists_mem_targetSubspace_norm_populationBeta_sub_le`,
   `populationBeta_mem_targetSubspace_of_populationGamma_eq_zero`,
   `norm_orthogonalProjection_populationBeta_le`.
-* `arXiv:0904.0430v1`, Section 2.2 (Eqs. (2.4)–(2.9)) & Section 4.1 Model (A): `comboBeta`,
+* `arXiv:0904.0430v2`, Section 2.2 (Eqs. (2.4)–(2.9)) & Section 4.1 Model (A): `comboBeta`,
   `comboGamma`, `empiricalGammaVec`, `empiricalEtaVec`, `empiricalBeta`, `empiricalGamma`,
   `feasibleCoeffSet`, `exists_isMinOn_convexProjection`, `tanhTestFun`, `asymmGaussTestFun`,
   `modelAQ`, `isNGCADensity_modelA_fin2`.

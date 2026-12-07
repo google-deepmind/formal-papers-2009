@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Ivan Yu. Mogilnykh, "On weak isometries of
-   Preparata codes", arXiv:0902.2316 (v1), https://arxiv.org/abs/0902.2316. Original paper
+   Preparata codes", arXiv:0902.2316 (v3), https://arxiv.org/abs/0902.2316. Original paper
    copyright (c) 2009 the author(s), licensed under CC BY 3.0
    (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
    https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
@@ -15,7 +15,7 @@ public import Papers.arxiv_0902_2316.PuncturedPreparata
 # Section 3: Weak Isometry of Preparata Codes
 
 This module formalizes Section 3 of Ivan Yu. Mogilnykh, *"On weak isometries of Preparata codes"*
-(`arXiv:0902.2316v1`):
+(`arXiv:0902.2316v3`):
 
 1. **Unique common zero coordinate for weight-6 blocks through $\{r, s, k\}$**
    (`existsUnique_zero_coord_preparata`): for any reduced Preparata code `C` of length `n = 2 ^ m`

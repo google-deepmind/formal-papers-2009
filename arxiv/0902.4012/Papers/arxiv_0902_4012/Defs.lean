@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work): Adapted (AI-generated Lean 4 formalization) from:
-Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v2),
-https://arxiv.org/abs/0902.4012v2. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
+Alexandru Chirvasitu, "When is the diagonal functor Frobenius?", arXiv:0902.4012 (v5),
+https://arxiv.org/abs/0902.4012v5. Original paper copyright (c) 2009 Alexandru Chirvasitu, licensed
 under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), provided without warranties (see
 Sections 5-6 of https://creativecommons.org/licenses/by/3.0/legalcode). Modifications: mathematical
 statements and proofs translated and formalized in Lean 4; no endorsement by the original author is
@@ -20,7 +20,7 @@ import Mathlib.CategoryTheory.Limits.Types.Coproducts
 # Admissible Categories and Invariant Systems
 
 This module formalizes the foundational definitions and basic properties from Section 2 of
-Alexandru Chirvasitu, *When is the diagonal functor Frobenius?* (`arXiv:0902.4012v2`).
+Alexandru Chirvasitu, *When is the diagonal functor Frobenius?* (`arXiv:0902.4012v5`).
 
 Given a functor `U : C ⥤ Type v` with left adjoint `T : Type v ⥤ C`, a category `C` is
 *admissible* if `C` is complete and cocomplete, `U` is faithful, `U.obj c` has at least two

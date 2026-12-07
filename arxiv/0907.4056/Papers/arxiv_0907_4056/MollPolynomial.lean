@@ -1,7 +1,7 @@
 module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Moa Apagodu, "Series Evaluation of a
-   Quartic Integral", arXiv:0907.4056 (v1), https://arxiv.org/abs/0907.4056v1. Public domain
+   Quartic Integral", arXiv:0907.4056 (v3), https://arxiv.org/abs/0907.4056v3. Public domain
    dedication under CC Public Domain (https://creativecommons.org/licenses/publicdomain/),
    provided without warranties. Modifications: formalized in Lean 4; no endorsement by the
    original authors is implied. See README.md.
@@ -46,7 +46,7 @@ specialization of the closing polynomial-part problem.
 
 ## Source correspondence
 
-Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v1`
+Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:0907.4056v3`
 (`main.tex`):
 - Associated polynomial $P_m(a)$ (lines 73–77): `mollPoly`, `mollPoly_def`, `eval_mollPoly`,
   `eval_mollPoly_neg_one`, `mollPoly_zero`, `mollPoly_one`, `natDegree_mollPoly`,
@@ -63,7 +63,7 @@ Corresponds to Moa Apagodu, *Series Evaluation of a Quartic Integral*, `arXiv:09
 
 ## Formalization notes
 
-On line 208 of `arXiv:0907.4056v1` (`main.tex`), after defining
+On line 208 of `arXiv:0907.4056v3` (`main.tex`), after defining
 $P_m^n(a) := \mathrm{closedForm}(n, m, a) \times \frac{1}{2n} \sum_{l=0}^{\infty} \cdots$ on
 lines 201–203, the special case $n = 2$ states
 $\mathrm{closedForm}(2, m, a) = \frac{\pi}{2} \frac{1}{(2(a+1))^{m+1/2}}$, which is the prefactor

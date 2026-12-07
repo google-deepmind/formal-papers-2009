@@ -1,11 +1,13 @@
-# When Is the Diagonal Functor Frobenius? (`arXiv:0902.4012v2`)
+# When Is the Diagonal Functor Frobenius? (`arXiv:0902.4012v5`)
 
-Lean 4 (`v4.36.0`) formalization of Alexandru Chirvasitu, *When is the diagonal functor Frobenius?* (`arXiv:0902.4012v2`).
+> This formalization is of v5 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
+Lean 4 (`v4.36.0`) formalization of Alexandru Chirvasitu, *When is the diagonal functor Frobenius?* (`arXiv:0902.4012v5`).
 
 ## Formalization Notes
 
 All formalizable definitions, lemmas, propositions, theorems, and examples in
-`main.tex` (`arXiv:0902.4012v2`) hold as stated. For formalization clarity:
+`main.tex` (`arXiv:0902.4012v5`) hold as stated. For formalization clarity:
 - `IsAdmissibleCategory` (`Papers/arxiv_0902_4012/Defs.lean`) directly encodes Definition 2.1(1)–(4)
   (TeX label `de:adm`, `main.tex:276-291`), including condition (4) (existence of a smallest finite
   supporting subset `Y ⊆ X` for every `t : U.obj (T.obj X)`).
@@ -36,14 +38,14 @@ All formalizable definitions, lemmas, propositions, theorems, and examples in
 - **Title**: *When is the diagonal functor Frobenius?*
 - **Author**: Alexandru Chirvasitu
 - **Copyright**: Copyright © 2009 Alexandru Chirvasitu, retained under the source paper license.
-- **Source**: https://arxiv.org/abs/0902.4012v2 (`arXiv:0902.4012v2`)
+- **Source**: https://arxiv.org/abs/0902.4012v5 (`arXiv:0902.4012v5`)
 - **Source Paper License**: Creative Commons Attribution 3.0 Unported (`CC BY 3.0`), https://creativecommons.org/licenses/by/3.0/ (legal code: https://creativecommons.org/licenses/by/3.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is licensed without warranties of any kind; see Sections 5–6 of https://creativecommons.org/licenses/by/3.0/legalcode.
 - **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_0902_4012/*.lean`) and companion documentation (`README.md`) constitute an AI-generated formalization adapted from the source preprint, translating its mathematical definitions, theorem statements, examples, and proofs into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 
-- **Coverage**: All formalizable compiled definitions, remarks, lemmas, propositions, theorems, monoid corollaries, and examples across the Introduction and Sections 1–3 of `arXiv:0902.4012v2` are formalized over genuine categorical and algebraic carriers (`Type u`, `ModuleCat.{u} R` for arbitrary possibly non-commutative rings `R`, `SingleObj M`, `Discrete J`, `ConnectedComponents I`, and `TorsionModuleCat R` over discrete valuation rings `R`).
+- **Coverage**: All formalizable compiled definitions, remarks, lemmas, propositions, theorems, monoid corollaries, and examples across the Introduction and Sections 1–3 of `arXiv:0902.4012v5` are formalized over genuine categorical and algebraic carriers (`Type u`, `ModuleCat.{u} R` for arbitrary possibly non-commutative rings `R`, `SingleObj M`, `Discrete J`, `ConnectedComponents I`, and `TorsionModuleCat R` over discrete valuation rings `R`).
 - **Expository remarks & open problems**: The source's explicitly unproved universal-algebra overview (Section 2, `main.tex:315-331`), unproved remark on general Noetherian local integral domains (Remark 3.6, TeX label `re:genex`, `main.tex:954-957`), and three open-ended research questions (Section 4, TeX label `se:4`, Problems 1–3, `main.tex:1056-1087`) are informal exposition in the preprint and are not formalized as theorems.
 - **Formalization notes**: Clarified conventions for `IsAdmissibleCategory`, `[Nontrivial R]`, and empty index categories are documented above under `## Formalization Notes`.
 
@@ -51,7 +53,7 @@ All formalizable definitions, lemmas, propositions, theorems, and examples in
 
 - **Modules**: [`Papers/arxiv_0902_4012/`](Papers/arxiv_0902_4012/) (`Papers_arxiv_0902_4012`, paper declarations in `namespace Papers.arxiv_0902_4012`).
 
-| Source item & TeX label (`arXiv:0902.4012v2`) | Module | Key Lean declarations |
+| Source item & TeX label (`arXiv:0902.4012v5`) | Module | Key Lean declarations |
 |:--- |:--- |:--- |
 | Definition 1.1 (unlabeled, `main.tex:180-184`), Remarks 1.2–1.3 (`main.tex:187-206`) | `PaperLib/CategoryTheory/Adjunction/Frobenius.lean` | `CategoryTheory.Functor.IsFrobenius`, `CategoryTheory.IsFrobeniusCategory`, `CategoryTheory.isFrobeniusCategory_iff_nonempty_lim_iso_colim`, `CategoryTheory.isFrobeniusCategory_of_isEmpty_iff_hasZeroObject` |
 | Lemma 1.4 (`le:discr_conn`, `main.tex:212-231`) | `PaperLib/CategoryTheory/Adjunction/Frobenius.lean` | `CategoryTheory.IsFrobeniusCategory.of_connectedComponents`, `CategoryTheory.IsFrobeniusCategory.discrete_connectedComponents`, `CategoryTheory.IsFrobeniusCategory.component_of_hasZeroObject`, `CategoryTheory.isFrobeniusCategory_iff_connectedComponents` |

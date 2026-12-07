@@ -2,7 +2,7 @@ module
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Elmar Diederichs, Anatoli Juditsky,
    Vladimir Spokoiny, Christof Schuette, "Sparse NonGaussian Component Analysis",
-   arXiv:0904.0430 (v1), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
+   arXiv:0904.0430 (v2), https://arxiv.org/abs/0904.0430. Public domain dedication under CC Public
    Domain (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
    README.md.
@@ -22,7 +22,7 @@ import TauCeti.Analysis.InnerProductSpace.JohnEllipsoid
 # Rounding Ellipsoids and Subspace Recovery
 
 This module formalizes the Fritz John rounding-ellipsoid subspace recovery theory of Diederichs,
-Juditsky, Spokoiny, and Schuette, *Sparse NonGaussian Component Analysis* (`arXiv:0904.0430v1`),
+Juditsky, Spokoiny, and Schuette, *Sparse NonGaussian Component Analysis* (`arXiv:0904.0430v2`),
 under standard Lean axioms.
 
 ## Main declarations
