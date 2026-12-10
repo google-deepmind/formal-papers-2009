@@ -116,10 +116,10 @@ with zero external megatheorems and zero unproved hypotheses:
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-0902.2316/Defs.lean` | Section 1 definitions (`BinaryWord`, codes, designs, `minDistGraph`, space automorphisms, equivalence, isometries, weak isometries, metrical rigidity) and Theorem 2 |
-| `Papers/arxiv-0902.2316/JohnsonDesign.lean` | Johnson sphere-packing bounds and Semakov–Zinoviev–Zaitsev $2$-design and $3$-design theorems for minimum distance $5$ and $6$ |
-| `Papers/arxiv-0902.2316/PreparataCode.lean` | Baker–van Lint–Wilson construction over $\mathrm{GF}(2^{m-1})$, `IsPreparataCode`, `IsPuncturedPreparataCode`, Lemma 1, and Lemma 5 |
-| `Papers/arxiv-0902.2316/PuncturedShells.lean` | Section 2 (Part I): Corollary 1, `adjWeightShell`, `shellPairZeroA/B/C`, and Lemmas 2–4 |
-| `Papers/arxiv-0902.2316/PuncturedPreparata.lean` | Section 2 (Part II): Constant-weight bounds, Theorem 1, Corollary 2, and non-vacuity witness at $n = 2^{10} - 1$ |
-| `Papers/arxiv-0902.2316/ExtendedPreparata.lean` | Section 3: Lemmas 6–8, Theorem 3, Corollary 3, and non-vacuity witness at $n = 2^{12}$ |
+| `Papers/arxiv_0902_2316/Defs.lean` | Section 1 definitions (`BinaryWord`, codes, designs, `minDistGraph`, space automorphisms, equivalence, isometries, weak isometries, metrical rigidity) and Theorem 2 |
+| `Papers/arxiv_0902_2316/JohnsonDesign.lean` | Johnson sphere-packing bounds and Semakov–Zinoviev–Zaitsev $2$-design and $3$-design theorems for minimum distance $5$ and $6$ |
+| `Papers/arxiv_0902_2316/PreparataCode.lean` | Baker–van Lint–Wilson construction over $\mathrm{GF}(2^{m-1})$, `IsPreparataCode`, `IsPuncturedPreparataCode`, Lemma 1, and Lemma 5 |
+| `Papers/arxiv_0902_2316/PuncturedShells.lean` | Section 2 (Part I): Corollary 1, `adjWeightShell`, `shellPairZeroA/B/C`, and Lemmas 2–4 |
+| `Papers/arxiv_0902_2316/PuncturedPreparata.lean` | Section 2 (Part II): Constant-weight bounds, Theorem 1, Corollary 2, and non-vacuity witness at $n = 2^{10} - 1$ |
+| `Papers/arxiv_0902_2316/ExtendedPreparata.lean` | Section 3: Lemmas 6–8, Theorem 3, Corollary 3, and non-vacuity witness at $n = 2^{12}$ |
 | `Papers/arxiv-0902.2316.lean` | Top-level umbrella module re-exporting all modules of the formalization |

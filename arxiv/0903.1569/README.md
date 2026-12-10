@@ -6,7 +6,7 @@ Lean 4 formalization under standard Lean axioms (`propext`, `Classical.choice`, 
 
 ## Formalization Notes
 
-The following two statement-level discrepancies appear in the compiled LaTeX source (`main.tex`, `arXiv:0903.1569v1`) and are accompanied by compiling counterexamples and amended formulations in `Papers/arxiv-0903.1569/Examples.lean`.
+The following two statement-level discrepancies appear in the compiled LaTeX source (`main.tex`, `arXiv:0903.1569v1`) and are accompanied by compiling counterexamples and amended formulations in `Papers/arxiv_0903_1569/Examples.lean`.
 
 ### 1. Domain of nonnegativity of $\phi$ in Example 3.5 (`main.tex:417-420`)
 
@@ -50,8 +50,8 @@ Two minor statement-level edge cases in Examples 3.4 and 3.5 (at $k = 1$ in Exam
 
 | Source section | Lean module | Main declarations |
 |:--- |:--- |:--- |
-| Section 1 & Definition 2.1, Remark 2.2 | `Papers/arxiv-0903.1569/Defs.lean` | `banach_contraction_principle`, `edelstein_fixed_point`, `branciari_fixed_point`, `IsTIntegralContractionWith`, `IsTIntegralContraction`, `isTIntegralContractionWith_id_const_one_iff`, `IsTIntegralContraction.isBranciariContraction_of_id` |
-| Section 2 (Theorem 2.5) & Section 3 (Remarks 3.1–3.2, Theorem 3.3) | `Papers/arxiv-0903.1569/MainTheorem.lean` | `IsTIntegralContractionWith.lt_of_integral_le_mul`, `.continuous`, `.tendsto_dist_iterate_step`, `.isBounded_range_comp_iterate`, `.cauchySeq_comp_iterate`, `.exists_isFixedPt`, `.eq_of_isFixedPt`, `theorem_2_5`, `remark_3_1_banach`, `remark_3_2_branciari`, `theorem_3_3` |
-| Examples 2.3, 3.4, and 3.5 (setup, kernel, non-reduction) | `Papers/arxiv-0903.1569/Examples.lean` | `isTIntegralContractionWith_example23`, `contractingWith_example34F_one`, `not_exists_contraction_example34F`, `example34_existsUnique_fixedPt`, `example35RawPhi_three_neg`, `integral_example35Phi_eq_rpow_inv`, `isPositiveIntegralKernel_example35Phi`, `not_isEdelsteinContractive_example35F`, `not_isBranciariContraction_example35F`, `not_isTContraction_example35` |
-| Example 3.5 ($T$-properties, Cases 1–5, fixed-point conclusion) | `Papers/arxiv-0903.1569/Example35Contraction.lean` | `example35T_involutive`, `continuous_example35T`, `isSequentiallyConvergent_example35T`, `example35_case1`–`example35_case5`, `isTIntegralContractionWith_example35`, `example35_existsUnique_fixedPt` |
+| Section 1 & Definition 2.1, Remark 2.2 | `Papers/arxiv_0903_1569/Defs.lean` | `banach_contraction_principle`, `edelstein_fixed_point`, `branciari_fixed_point`, `IsTIntegralContractionWith`, `IsTIntegralContraction`, `isTIntegralContractionWith_id_const_one_iff`, `IsTIntegralContraction.isBranciariContraction_of_id` |
+| Section 2 (Theorem 2.5) & Section 3 (Remarks 3.1–3.2, Theorem 3.3) | `Papers/arxiv_0903_1569/MainTheorem.lean` | `IsTIntegralContractionWith.lt_of_integral_le_mul`, `.continuous`, `.tendsto_dist_iterate_step`, `.isBounded_range_comp_iterate`, `.cauchySeq_comp_iterate`, `.exists_isFixedPt`, `.eq_of_isFixedPt`, `theorem_2_5`, `remark_3_1_banach`, `remark_3_2_branciari`, `theorem_3_3` |
+| Examples 2.3, 3.4, and 3.5 (setup, kernel, non-reduction) | `Papers/arxiv_0903_1569/Examples.lean` | `isTIntegralContractionWith_example23`, `contractingWith_example34F_one`, `not_exists_contraction_example34F`, `example34_existsUnique_fixedPt`, `example35RawPhi_three_neg`, `integral_example35Phi_eq_rpow_inv`, `isPositiveIntegralKernel_example35Phi`, `not_isEdelsteinContractive_example35F`, `not_isBranciariContraction_example35F`, `not_isTContraction_example35` |
+| Example 3.5 ($T$-properties, Cases 1–5, fixed-point conclusion) | `Papers/arxiv_0903_1569/Example35Contraction.lean` | `example35T_involutive`, `continuous_example35T`, `isSequentiallyConvergent_example35T`, `example35_case1`–`example35_case5`, `isTIntegralContractionWith_example35`, `example35_existsUnique_fixedPt` |
 | Root export | `Papers/arxiv-0903.1569.lean` | Re-exports all modules in `Papers.arxiv_0903_1569` |

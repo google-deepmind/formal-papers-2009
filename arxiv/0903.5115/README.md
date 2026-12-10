@@ -30,13 +30,13 @@ Notes on source statement discrepancies encountered while formalizing
   whenever `t ≠ 0`. This local typographic sign slip in one case of the verification does not
   affect the validity of Proposition 3 or Theorem 1.
 - **Lean counterexample**: `Papers.arxiv_0903_5115.erratum_sea4_d_sign_counterexample` in
-  `Papers/arxiv-0903.5115/Main.lean` proves on the paper's genuine sequential effect algebra
+  `Papers/arxiv_0903_5115/Main.lean` proves on the paper's genuine sequential effect algebra
   `CounterexampleElem` (`E₀`) that at `n = 1`, `(i, k, m) = (1, 0, 0)`, and `(r, s, t) = (1, 0, 1)`,
   the nested product evaluates to `d_{2, 0, 2}`, which is distinct from `d_{2, 0, 0}` given by
   `n + m - t - is - kr = 0`.
 - **Formalization**: `Papers.arxiv_0903_5115.erratum_sea4_d_sign_repaired` (via
   `Papers.arxiv_0903_5115.sprod_b_sprod_d_d` in
-  `Papers/arxiv-0903.5115/Counterexample.lean`) proves the general corrected four-way equality
+  `Papers/arxiv_0903_5115/Counterexample.lean`) proves the general corrected four-way equality
   with `+ t` for all `n ∈ ℕ⁺`, `i, k, r, s ∈ ℕ` (`i² + k² ≠ 0`, `r² + s² ≠ 0`), and `m, t ∈ ℤ`.
 
 ## Source & Attribution
@@ -72,16 +72,16 @@ Notes on source statement discrepancies encountered while formalizing
 
 - `Papers/arxiv-0903.5115.lean`: top-level entry module re-exporting all formalization modules in
   `namespace Papers.arxiv_0903_5115`.
-- `Papers/arxiv-0903.5115/Propositions.lean`: formalizes `AverageValueInequality`, Propositions 1
+- `Papers/arxiv_0903_5115/Propositions.lean`: formalizes `AverageValueInequality`, Propositions 1
   and 2 (`orth_sq_of_orth`, `prop_1`, `prop_1_of_orth`, `prop_2`,
   `averageValueInequality_of_isOrthoalgebra`), and non-degenerate joint satisfiability witnesses on
   `Set.Icc (0 : ℚ) 1` and `Bool × Set.Icc (0 : ℚ) 1`.
-- `Papers/arxiv-0903.5115/Counterexample.lean`: constructs the carrier `CounterexampleElem` (`E₀`),
+- `Papers/arxiv_0903_5115/Counterexample.lean`: constructs the carrier `CounterexampleElem` (`E₀`),
   its partial orthogonal sum `oadd`, orthosupplement `ocompl`, and sequential product `sprod`, and
   proves Proposition 3 (`instEffectAlgebraCounterexampleElem`,
   `instSequentialEffectAlgebraCounterexampleElem`, `isCommutative_counterexampleElem`,
   `isSharp_counterexample_iff`).
-- `Papers/arxiv-0903.5115/Main.lean`: proves Theorem 1 (`thm_1_witness`,
+- `Papers/arxiv_0903_5115/Main.lean`: proves Theorem 1 (`thm_1_witness`,
   `not_averageValueInequality_counterexampleElem`, `thm_1`) refuting the average value inequality,
   plus the counterexample and amended identity for the verification sign discrepancy recorded in
   `## Formalization Notes`.

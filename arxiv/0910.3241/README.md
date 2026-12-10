@@ -39,9 +39,9 @@ underlying filtering algorithm or main mathematical conclusions of the paper.
     $-400/200 - (-10)(10)/2 - 400/200 = +46 > 0$, so the literal density $\exp(46) > 1$, whereas
     the symmetric three-leg unnormalized density is bounded above by $1$ everywhere.
 - **Lean counterexample**: `Papers.arxiv_0910_3241.exists_literal_new_eq_counterexample_fin_two` in
-  `Papers/arxiv-0910.3241/BackwardSampling.lean` (comparing `Papers.arxiv_0910_3241.literalBackwardUnnormDensity`
+  `Papers/arxiv_0910_3241/BackwardSampling.lean` (comparing `Papers.arxiv_0910_3241.literalBackwardUnnormDensity`
   against `Papers.arxiv_0910_3241.backwardUnnormDensity`).
-- **Repaired declarations** (`Papers/arxiv-0910.3241/BackwardSampling.lean`):
+- **Repaired declarations** (`Papers/arxiv_0910_3241/BackwardSampling.lean`):
   - `Papers.arxiv_0910_3241.backwardPotential` and `Papers.arxiv_0910_3241.backwardUnnormDensity`: use the symmetric factor
     $(X^{n+1} - X^{\mathrm{new}} - F_n)$ on both sides of $(G_n^* G_n)^{-1}$.
   - `Papers.arxiv_0910_3241.backwardPotential_nonneg`, `Papers.arxiv_0910_3241.backwardUnnormDensity_le_exp_prior`,
@@ -68,9 +68,9 @@ underlying filtering algorithm or main mathematical conclusions of the paper.
     $X^n = X^{n+1} = (1, 0)^\top$, the potential satisfies $V(X^n, X^{n+1}) = 1$, giving
     `bmainLHS = exp(-1) < 1 < exp(1) = literalBmainRHS`.
 - **Lean counterexample**: `Papers.arxiv_0910_3241.exists_bmain_literal_counterexample_fin_two` in
-  `Papers/arxiv-0910.3241/SparseObservations.lean` (comparing `Papers.arxiv_0910_3241.bmainLHS` against
+  `Papers/arxiv_0910_3241/SparseObservations.lean` (comparing `Papers.arxiv_0910_3241.bmainLHS` against
   `Papers.arxiv_0910_3241.literalBmainRHS`).
-- **Repaired declarations** (`Papers/arxiv-0910.3241/SparseObservations.lean`):
+- **Repaired declarations** (`Papers/arxiv_0910_3241/SparseObservations.lean`):
   - `Papers.arxiv_0910_3241.repairedBmainRHS`: defines the negated right-hand exponent
     $\exp\bigl(-V(X^n, X^{n+1})\bigr)$.
   - `Papers.arxiv_0910_3241.twoStep_bmain_repaired`: establishes `bmainLHS = repairedBmainRHS` at every fixed
@@ -95,7 +95,7 @@ underlying filtering algorithm or main mathematical conclusions of the paper.
     = (2\pi)^{-m/2} \int \exp(-V(x)) \, \varphi(x) \, \mathrm{d}x.$$
   Because the prefactor is identical for every particle, it cancels identically in all
   self-normalized importance ratios and resampling weights.
-- **Formalized declarations** (`Papers/arxiv-0910.3241/ForwardStep.lean`):
+- **Formalized declarations** (`Papers/arxiv_0910_3241/ForwardStep.lean`):
   - `Papers.arxiv_0910_3241.forward_integral_pushforward_stdGaussian_eq`: states the exact
     change-of-variables identity with $(2\pi)^{-m/2}$ on the right-hand side.
   - `Papers.arxiv_0910_3241.forward_integral_pushforward_stdGaussian_ratio_eq`: verifies that the
@@ -117,8 +117,8 @@ underlying filtering algorithm or main mathematical conclusions of the paper.
   quadratic-form bound `hGCurr_bdd` ($v^\top G_n(x)^\top G_n(x) v \le M \, (v^\top v)$ for a
   constant $M > 0$ independent of $x$), which holds automatically whenever $G_n$ is constant (see
   `integrable_twoStepUnnormDensityProd_constDiff`).
-- **Formalized declarations** (`Papers/arxiv-0910.3241/SparseObservations.lean`,
-  `Papers/arxiv-0910.3241/MultiStepGap.lean`):
+- **Formalized declarations** (`Papers/arxiv_0910_3241/SparseObservations.lean`,
+  `Papers/arxiv_0910_3241/MultiStepGap.lean`):
   - `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityProd`,
     `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityVec`, and
     `Papers.arxiv_0910_3241.integral_twoStep_implicit_ratio_eq` carry the explicit hypothesis
@@ -179,39 +179,39 @@ formalization:
 
 | Paper Reference (`arXiv:0910.3241v1`) | Primary Lean Module(s) | Key Declarations |
 |:--- |:--- |:--- |
-| Sec. 1–2, Eqs. (1), (3) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.eulerFilterStep`, `Papers.arxiv_0910_3241.eulerFilterStep_diagonal_apply`, `Papers.arxiv_0910_3241.hasLaw_eulerFilterStep`, `Papers.arxiv_0910_3241.hasLaw_eulerFilterStep_of_isStandardBrownianVec` |
-| Sec. 1, Eq. (2) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.obsModel`, `Papers.arxiv_0910_3241.hasLaw_obsModel` |
-| Sec. 2, Eq. (4) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.priorQuadForm`, `Papers.arxiv_0910_3241.forwardPotential`, `Papers.arxiv_0910_3241.forwardPosteriorDensity`, `Papers.arxiv_0910_3241.integrable_forwardUnnormDensity`, `Papers.arxiv_0910_3241.integral_forwardPosteriorDensity_eq_one` |
-| Sec. 2, Eq. (5) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.argumentMatching_1d_eq`, `Papers.arxiv_0910_3241.gaussianReal_map_sqrt_mul`, `Papers.arxiv_0910_3241.forwardPotential_pos_of_ne`, `Papers.arxiv_0910_3241.no_args_solution_at_zero_of_ne` |
-| Sec. 2, Eqs. (6), (7) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.taylorLinearizedObs`, `Papers.arxiv_0910_3241.linearizedObsShift`, `Papers.arxiv_0910_3241.taylorLinearizedObs_sub_eq` |
-| Sec. 2, Eq. (8) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.iterPosteriorCov`, `Papers.arxiv_0910_3241.iterPosteriorMean`, `Papers.arxiv_0910_3241.iterInnovCov`, `Papers.arxiv_0910_3241.iterRemainder`, `Papers.arxiv_0910_3241.iter_quadForm_completion` |
-| Sec. 2, Eq. (9) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.exists_cholesky_lower_pos_diag`, `Papers.arxiv_0910_3241.exists_iterPosteriorCov_cholesky`, `Papers.arxiv_0910_3241.iter_cholesky_solve` |
-| Sec. 2, Eqs. (10), (11) | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.fixedPoint_potential_eq`, `Papers.arxiv_0910_3241.fixedPoint_unnormDensity_eq`, `Papers.arxiv_0910_3241.tendsto_linearizedObsShift_and_iterRemainder` |
-| Sec. 2, Eq. (12) (Bayes), Jacobian, weights, resampling | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.bayes_gaussian_product_eq`, `Papers.arxiv_0910_3241.implicit_det_fderiv_eq`, `Papers.arxiv_0910_3241.forward_integral_pushforward_stdGaussian_ratio_eq`, `Papers.arxiv_0910_3241.forward_resampling_unbiased`, `Papers.arxiv_0910_3241.prod_implicitWeight_eq_exp_neg_sum_log` |
-| Sec. 2, Diagonal sparsity & Kalman collapse | `Papers/arxiv-0910.3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.inv_iterPosteriorCov_diagonal`, `Papers.arxiv_0910_3241.diagonalCholeskyFactor_spec`, `Papers.arxiv_0910_3241.linearObs_iterate_eq`, `Papers.arxiv_0910_3241.linearObs_kalman_coincidence`, `Papers.arxiv_0910_3241.exists_forwardStep_coupled_fin_two_witness` |
-| Sec. 3, Eq. (13) (and literal formalization note) | `Papers/arxiv-0910.3241/BackwardSampling.lean` | `Papers.arxiv_0910_3241.literalBackwardUnnormDensity`, `Papers.arxiv_0910_3241.backwardPotential`, `Papers.arxiv_0910_3241.backwardPosteriorDensity`, `Papers.arxiv_0910_3241.exists_literal_new_eq_counterexample_fin_two`, `Papers.arxiv_0910_3241.integral_backwardPosteriorDensity_eq_one` |
-| Sec. 3, 3-leg iteration, Cholesky & resampling | `Papers/arxiv-0910.3241/BackwardSampling.lean` | `Papers.arxiv_0910_3241.backwardIterCov`, `Papers.arxiv_0910_3241.backwardIterMean`, `Papers.arxiv_0910_3241.backward_quadForm_threeTerm_completion`, `Papers.arxiv_0910_3241.backward_fixedPoint_potential_eq`, `Papers.arxiv_0910_3241.backward_resampling_unbiased`, `Papers.arxiv_0910_3241.exists_backwardSampling_coupled_fin_two_witness` |
-| Sec. 4, Eqs. (14), (15) | `Papers/arxiv-0910.3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.twoStepPotential`, `Papers.arxiv_0910_3241.twoStepUnnormDensity`, `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityProd`, `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityVec` |
-| Sec. 4, Eqs. (16)–(21) | `Papers/arxiv-0910.3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.linObsTarget`, `Papers.arxiv_0910_3241.twoStepCovNext`, `Papers.arxiv_0910_3241.twoStepCovCurr`, `Papers.arxiv_0910_3241.quadForm_twoStepNext_completion`, `Papers.arxiv_0910_3241.quadForm_twoStepCurr_completion`, `Papers.arxiv_0910_3241.quadForm_twoStepLinPotential_eq` |
-| Sec. 4, Eqs. (22), (23) | `Papers/arxiv-0910.3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.twoStep_simpler_solve`, `Papers.arxiv_0910_3241.seqBlockMatrix`, `Papers.arxiv_0910_3241.det_seqBlockMatrix`, `Papers.arxiv_0910_3241.hasFDerivAt_seqCholeskyMap`, `Papers.arxiv_0910_3241.twoStepWemiss_of_fixedPoint` |
-| Sec. 4, Eq. (24) (and sign repair) | `Papers/arxiv-0910.3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.bmainLHS`, `Papers.arxiv_0910_3241.literalBmainRHS`, `Papers.arxiv_0910_3241.repairedBmainRHS`, `Papers.arxiv_0910_3241.twoStep_bmain_repaired`, `Papers.arxiv_0910_3241.exists_bmain_literal_counterexample_fin_two` |
-| Sec. 4, Weights, 1-step collapse, `r`-gap | `Papers/arxiv-0910.3241/MultiStepGap.lean` | `Papers.arxiv_0910_3241.integral_twoStep_cholesky_linearObs_ratio_eq`, `Papers.arxiv_0910_3241.twoStep_resampling_unbiased`, `Papers.arxiv_0910_3241.twoStepIterate_linear_const_oneStep`, `Papers.arxiv_0910_3241.quadForm_rGap_collapse`, `Papers.arxiv_0910_3241.exists_twoStep_coupled_fin_two_witness` |
-| Sec. 5, Eq. (25), AR(1) growth rate | `Papers/arxiv-0910.3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.pzndInit`, `Papers.arxiv_0910_3241.pzndDrift`, `Papers.arxiv_0910_3241.sum_pzndDrift_eq_zero`, `Papers.arxiv_0910_3241.contDiffAt_pzndDrift`, `Papers.arxiv_0910_3241.pzndDeltaVar_eq`, `Papers.arxiv_0910_3241.variance_pzndGrowthRate_stationary` |
-| Sec. 5, SeaWiFS `log P` & 1%-floored Euler | `Papers/arxiv-0910.3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.pzndFlooredEulerStep_pos`, `Papers.arxiv_0910_3241.pzndFlooredEulerStep_denominators_pos`, `Papers.arxiv_0910_3241.seawifsObs_not_linear_at_pzndInit`, `Papers.arxiv_0910_3241.hasFDerivAt_seawifsObs` |
-| Sec. 5, Diversity remark & Table 1 | `Papers/arxiv-0910.3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.distinctResampledCount`, `Papers.arxiv_0910_3241.integral_distinctResampledCount_eq`, `Papers.arxiv_0910_3241.distinctResampledCount_le_uniform`, `Papers.arxiv_0910_3241.uniform_resampling_diversity_loss_lt`, `Papers.arxiv_0910_3241.table1_uniform_hundred_bounds`, `Papers.arxiv_0910_3241.table1_uniform_ten_bounds` |
-| Sec. 6–7, Snyder et al. implicit & SIR collapse | `Papers/arxiv-0910.3241/HighDimDegeneracy.lean` | `Papers.arxiv_0910_3241.snyderImplicitMap`, `Papers.arxiv_0910_3241.map_snyderImplicitMap_stdGaussian`, `Papers.arxiv_0910_3241.effectiveSampleSize_snyderImplicit`, `Papers.arxiv_0910_3241.sirSecondMomentRatio_eq`, `Papers.arxiv_0910_3241.tendsto_sirSecondMomentRatio`, `Papers.arxiv_0910_3241.inv_effectiveSampleSize_le_sup'_weights`, `Papers.arxiv_0910_3241.sirSecondMomentRatio_dim_hundred` |
+| Sec. 1–2, Eqs. (1), (3) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.eulerFilterStep`, `Papers.arxiv_0910_3241.eulerFilterStep_diagonal_apply`, `Papers.arxiv_0910_3241.hasLaw_eulerFilterStep`, `Papers.arxiv_0910_3241.hasLaw_eulerFilterStep_of_isStandardBrownianVec` |
+| Sec. 1, Eq. (2) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.obsModel`, `Papers.arxiv_0910_3241.hasLaw_obsModel` |
+| Sec. 2, Eq. (4) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.priorQuadForm`, `Papers.arxiv_0910_3241.forwardPotential`, `Papers.arxiv_0910_3241.forwardPosteriorDensity`, `Papers.arxiv_0910_3241.integrable_forwardUnnormDensity`, `Papers.arxiv_0910_3241.integral_forwardPosteriorDensity_eq_one` |
+| Sec. 2, Eq. (5) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.argumentMatching_1d_eq`, `Papers.arxiv_0910_3241.gaussianReal_map_sqrt_mul`, `Papers.arxiv_0910_3241.forwardPotential_pos_of_ne`, `Papers.arxiv_0910_3241.no_args_solution_at_zero_of_ne` |
+| Sec. 2, Eqs. (6), (7) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.taylorLinearizedObs`, `Papers.arxiv_0910_3241.linearizedObsShift`, `Papers.arxiv_0910_3241.taylorLinearizedObs_sub_eq` |
+| Sec. 2, Eq. (8) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.iterPosteriorCov`, `Papers.arxiv_0910_3241.iterPosteriorMean`, `Papers.arxiv_0910_3241.iterInnovCov`, `Papers.arxiv_0910_3241.iterRemainder`, `Papers.arxiv_0910_3241.iter_quadForm_completion` |
+| Sec. 2, Eq. (9) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.exists_cholesky_lower_pos_diag`, `Papers.arxiv_0910_3241.exists_iterPosteriorCov_cholesky`, `Papers.arxiv_0910_3241.iter_cholesky_solve` |
+| Sec. 2, Eqs. (10), (11) | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.fixedPoint_potential_eq`, `Papers.arxiv_0910_3241.fixedPoint_unnormDensity_eq`, `Papers.arxiv_0910_3241.tendsto_linearizedObsShift_and_iterRemainder` |
+| Sec. 2, Eq. (12) (Bayes), Jacobian, weights, resampling | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.bayes_gaussian_product_eq`, `Papers.arxiv_0910_3241.implicit_det_fderiv_eq`, `Papers.arxiv_0910_3241.forward_integral_pushforward_stdGaussian_ratio_eq`, `Papers.arxiv_0910_3241.forward_resampling_unbiased`, `Papers.arxiv_0910_3241.prod_implicitWeight_eq_exp_neg_sum_log` |
+| Sec. 2, Diagonal sparsity & Kalman collapse | `Papers/arxiv_0910_3241/ForwardStep.lean` | `Papers.arxiv_0910_3241.inv_iterPosteriorCov_diagonal`, `Papers.arxiv_0910_3241.diagonalCholeskyFactor_spec`, `Papers.arxiv_0910_3241.linearObs_iterate_eq`, `Papers.arxiv_0910_3241.linearObs_kalman_coincidence`, `Papers.arxiv_0910_3241.exists_forwardStep_coupled_fin_two_witness` |
+| Sec. 3, Eq. (13) (and literal formalization note) | `Papers/arxiv_0910_3241/BackwardSampling.lean` | `Papers.arxiv_0910_3241.literalBackwardUnnormDensity`, `Papers.arxiv_0910_3241.backwardPotential`, `Papers.arxiv_0910_3241.backwardPosteriorDensity`, `Papers.arxiv_0910_3241.exists_literal_new_eq_counterexample_fin_two`, `Papers.arxiv_0910_3241.integral_backwardPosteriorDensity_eq_one` |
+| Sec. 3, 3-leg iteration, Cholesky & resampling | `Papers/arxiv_0910_3241/BackwardSampling.lean` | `Papers.arxiv_0910_3241.backwardIterCov`, `Papers.arxiv_0910_3241.backwardIterMean`, `Papers.arxiv_0910_3241.backward_quadForm_threeTerm_completion`, `Papers.arxiv_0910_3241.backward_fixedPoint_potential_eq`, `Papers.arxiv_0910_3241.backward_resampling_unbiased`, `Papers.arxiv_0910_3241.exists_backwardSampling_coupled_fin_two_witness` |
+| Sec. 4, Eqs. (14), (15) | `Papers/arxiv_0910_3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.twoStepPotential`, `Papers.arxiv_0910_3241.twoStepUnnormDensity`, `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityProd`, `Papers.arxiv_0910_3241.integrable_twoStepUnnormDensityVec` |
+| Sec. 4, Eqs. (16)–(21) | `Papers/arxiv_0910_3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.linObsTarget`, `Papers.arxiv_0910_3241.twoStepCovNext`, `Papers.arxiv_0910_3241.twoStepCovCurr`, `Papers.arxiv_0910_3241.quadForm_twoStepNext_completion`, `Papers.arxiv_0910_3241.quadForm_twoStepCurr_completion`, `Papers.arxiv_0910_3241.quadForm_twoStepLinPotential_eq` |
+| Sec. 4, Eqs. (22), (23) | `Papers/arxiv_0910_3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.twoStep_simpler_solve`, `Papers.arxiv_0910_3241.seqBlockMatrix`, `Papers.arxiv_0910_3241.det_seqBlockMatrix`, `Papers.arxiv_0910_3241.hasFDerivAt_seqCholeskyMap`, `Papers.arxiv_0910_3241.twoStepWemiss_of_fixedPoint` |
+| Sec. 4, Eq. (24) (and sign repair) | `Papers/arxiv_0910_3241/SparseObservations.lean` | `Papers.arxiv_0910_3241.bmainLHS`, `Papers.arxiv_0910_3241.literalBmainRHS`, `Papers.arxiv_0910_3241.repairedBmainRHS`, `Papers.arxiv_0910_3241.twoStep_bmain_repaired`, `Papers.arxiv_0910_3241.exists_bmain_literal_counterexample_fin_two` |
+| Sec. 4, Weights, 1-step collapse, `r`-gap | `Papers/arxiv_0910_3241/MultiStepGap.lean` | `Papers.arxiv_0910_3241.integral_twoStep_cholesky_linearObs_ratio_eq`, `Papers.arxiv_0910_3241.twoStep_resampling_unbiased`, `Papers.arxiv_0910_3241.twoStepIterate_linear_const_oneStep`, `Papers.arxiv_0910_3241.quadForm_rGap_collapse`, `Papers.arxiv_0910_3241.exists_twoStep_coupled_fin_two_witness` |
+| Sec. 5, Eq. (25), AR(1) growth rate | `Papers/arxiv_0910_3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.pzndInit`, `Papers.arxiv_0910_3241.pzndDrift`, `Papers.arxiv_0910_3241.sum_pzndDrift_eq_zero`, `Papers.arxiv_0910_3241.contDiffAt_pzndDrift`, `Papers.arxiv_0910_3241.pzndDeltaVar_eq`, `Papers.arxiv_0910_3241.variance_pzndGrowthRate_stationary` |
+| Sec. 5, SeaWiFS `log P` & 1%-floored Euler | `Papers/arxiv_0910_3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.pzndFlooredEulerStep_pos`, `Papers.arxiv_0910_3241.pzndFlooredEulerStep_denominators_pos`, `Papers.arxiv_0910_3241.seawifsObs_not_linear_at_pzndInit`, `Papers.arxiv_0910_3241.hasFDerivAt_seawifsObs` |
+| Sec. 5, Diversity remark & Table 1 | `Papers/arxiv_0910_3241/MarineEcosystem.lean` | `Papers.arxiv_0910_3241.distinctResampledCount`, `Papers.arxiv_0910_3241.integral_distinctResampledCount_eq`, `Papers.arxiv_0910_3241.distinctResampledCount_le_uniform`, `Papers.arxiv_0910_3241.uniform_resampling_diversity_loss_lt`, `Papers.arxiv_0910_3241.table1_uniform_hundred_bounds`, `Papers.arxiv_0910_3241.table1_uniform_ten_bounds` |
+| Sec. 6–7, Snyder et al. implicit & SIR collapse | `Papers/arxiv_0910_3241/HighDimDegeneracy.lean` | `Papers.arxiv_0910_3241.snyderImplicitMap`, `Papers.arxiv_0910_3241.map_snyderImplicitMap_stdGaussian`, `Papers.arxiv_0910_3241.effectiveSampleSize_snyderImplicit`, `Papers.arxiv_0910_3241.sirSecondMomentRatio_eq`, `Papers.arxiv_0910_3241.tendsto_sirSecondMomentRatio`, `Papers.arxiv_0910_3241.inv_effectiveSampleSize_le_sup'_weights`, `Papers.arxiv_0910_3241.sirSecondMomentRatio_dim_hundred` |
 
 ## Module Structure
 
 ### Paper Modules (`Papers/arxiv-0910.3241/`)
 
 - `Papers/arxiv-0910.3241.lean` — Umbrella module re-exporting all six paper modules.
-- `Papers/arxiv-0910.3241/ForwardStep.lean` — Sections 1–2 forward SDE discretization, Gaussian observation model, posterior density, argument matching, Taylor linearization, quadratic completion, Cholesky solving, implicit differentiation, resampling, sparsity, and linear Kalman collapse.
-- `Papers/arxiv-0910.3241/BackwardSampling.lean` — Section 3 three-leg backward interpolation, literal Eq. (13) counterexample, prior Gaussian domination, 3-leg completion, Cholesky sampling, and resampling.
-- `Papers/arxiv-0910.3241/SparseObservations.lean` — Section 4 two-step joint posterior integrability, two-stage completion, sequential block-triangular Jacobian determinant, and Eq. (24) sign counterexample and repair.
-- `Papers/arxiv-0910.3241/MultiStepGap.lean` — Section 4 joint importance weighting, inverse-CDF resampling, linear-observation one-step collapse, and multi-step `r`-gap induction.
-- `Papers/arxiv-0910.3241/MarineEcosystem.lean` — Section 5 four-state PZND marine ecosystem model, biomass conservation, AR(1) growth-rate dynamics, floored Euler positivity, SeaWiFS Jacobian, and multinomial resampling diversity bounds.
-- `Papers/arxiv-0910.3241/HighDimDegeneracy.lean` — Sections 6–7 isotropic Snyder et al. benchmark: one-step implicit optimality (`ESS = M`) vs. exponential SIR second-moment collapse.
+- `Papers/arxiv_0910_3241/ForwardStep.lean` — Sections 1–2 forward SDE discretization, Gaussian observation model, posterior density, argument matching, Taylor linearization, quadratic completion, Cholesky solving, implicit differentiation, resampling, sparsity, and linear Kalman collapse.
+- `Papers/arxiv_0910_3241/BackwardSampling.lean` — Section 3 three-leg backward interpolation, literal Eq. (13) counterexample, prior Gaussian domination, 3-leg completion, Cholesky sampling, and resampling.
+- `Papers/arxiv_0910_3241/SparseObservations.lean` — Section 4 two-step joint posterior integrability, two-stage completion, sequential block-triangular Jacobian determinant, and Eq. (24) sign counterexample and repair.
+- `Papers/arxiv_0910_3241/MultiStepGap.lean` — Section 4 joint importance weighting, inverse-CDF resampling, linear-observation one-step collapse, and multi-step `r`-gap induction.
+- `Papers/arxiv_0910_3241/MarineEcosystem.lean` — Section 5 four-state PZND marine ecosystem model, biomass conservation, AR(1) growth-rate dynamics, floored Euler positivity, SeaWiFS Jacobian, and multinomial resampling diversity bounds.
+- `Papers/arxiv_0910_3241/HighDimDegeneracy.lean` — Sections 6–7 isotropic Snyder et al. benchmark: one-step implicit optimality (`ESS = M`) vs. exponential SIR second-moment collapse.
 
 ### Supporting `PaperLib` Modules
 
